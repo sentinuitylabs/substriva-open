@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rec-fixture-001",
+    "place_id": "plc-fixture-001",
+    "manager_id": "mgr-fixture-lga-a",
+    "claim": "Example City Council lists this reserve in its published weed management plan as a site where an integrated weed control program applies.",
+    "claim_type": "treatment_program_published",
+    "evidence_class": "DOCUMENT",
+    "source_ids": ["src-fixture-001"],
+    "valid_from": "2025-11-03",
+    "valid_to": "2028-06-30",
+    "observed_at": null,
+    "freshness_class": "current",
+    "status": "published",
+    "known": [
+      "The reserve appears by name in the plan's site schedule.",
+      "The plan describes an integrated approach combining manual removal and targeted application."
+    ],
+    "unknown": [
+      "Which specific products were used at this reserve, if any.",
+      "The dates of any individual treatment event.",
+      "Whether the plan was carried out as written."
+    ],
+    "created_at": "2026-09-01T05:00:00Z",
+    "superseded_by": null
+  },
+  {
+    "id": "rec-fixture-002",
+    "place_id": "plc-fixture-001",
+    "manager_id": "mgr-fixture-lga-a",
+    "claim": "The reserve is recorded in the council's open space asset register as council-managed open space.",
+    "claim_type": "management_responsibility",
+    "evidence_class": "DOCUMENT",
+    "source_ids": ["src-fixture-002"],
+    "valid_from": "2024-02-19",
+    "valid_to": null,
+    "observed_at": null,
+    "freshness_class": "recent",
+    "status": "published",
+    "known": ["The register attributes management of this parcel to the council."],
+    "unknown": [
+      "Whether management responsibility has changed since the register was published.",
+      "Whether any adjoining land within the same reserve has a different manager."
+    ],
+    "created_at": "2026-09-01T05:10:00Z",
+    "superseded_by": null
+  },
+  {
+    "id": "rec-fixture-003",
+    "place_id": "plc-fixture-002",
+    "manager_id": "mgr-fixture-water",
+    "claim": "The water authority's corridor maintenance statement describes scheduled vegetation maintenance along this class of waterway corridor.",
+    "claim_type": "method_statement_published",
+    "evidence_class": "DOCUMENT",
+    "source_ids": ["src-fixture-003"],
+    "valid_from": "2021-06-30",
+    "valid_to": null,
+    "observed_at": null,
+    "freshness_class": "stale",
+    "status": "published",
+    "known": [
+      "The statement covers waterway corridors of this class generally.",
+      "It describes maintenance categories and intervals."
+    ],
+    "unknown": [
+      "Whether this specific segment is included.",
+      "Whether the statement is still current practice five years on.",
+      "Any treatment events at this segment."
+    ],
+    "created_at": "2026-09-01T05:20:00Z",
+    "superseded_by": null
+  },
+  {
+    "id": "rec-fixture-004",
+    "place_id": "plc-fixture-003",
+    "manager_id": "mgr-fixture-lga-b",
+    "claim": "Council minutes record approval of a revegetation program that includes this reserve.",
+    "claim_type": "restoration_activity_published",
+    "evidence_class": "DOCUMENT",
+    "source_ids": ["src-fixture-004", "src-fixture-005"],
+    "valid_from": "2026-04-14",
+    "valid_to": null,
+    "observed_at": null,
+    "freshness_class": "current",
+    "status": "published",
+    "known": [
+      "The program was approved at the April 2026 meeting.",
+      "The reserve is named in the program schedule."
+    ],
+    "unknown": [
+      "Whether planting has begun.",
+      "The species mix and planting density.",
+      "Who is delivering the work."
+    ],
+    "created_at": "2026-09-02T23:10:00Z",
+    "superseded_by": null
+  }
+]

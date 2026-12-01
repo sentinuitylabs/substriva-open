@@ -1,0 +1,12 @@
+# Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+# If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+name = "substriva-migrations"
+compatibility_date = "2026-09-01"
+
+[[d1_databases]]
+binding = "PARTNERS_DB"
+database_name = "substriva-partners"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations_live"
+migrations_table = "d1_migrations"

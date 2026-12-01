@@ -1,0 +1,108 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/*
+  Substriva semantic tokens.
+
+  Colour carries meaning here and is never decorative. The rules that constrain
+  it are as important as the values:
+
+    obsidian  substrate, unknown ground, the default state of everything
+    document  a public document or piece of information exists
+    living    documented restorative or living activity  (NOT "safe")
+    open      an unresolved question
+    stale     ageing or incomplete information
+    verified  rare, unusually well-evidenced significance  (NOT "healed")
+    warning   an actual contradiction or blocked state     (NOT "herbicide")
+
+  Darkness is the resting state. Illumination is earned by evidence.
+*/
+
+:root {
+  --obsidian: #0c100f;
+  --panel: #141a19;
+  --panel-raised: #1b2321;
+  --hairline: #232c2a;
+  --hairline-bright: #33403d;
+
+  --document: #4fb3c8;
+  --living: #6fa860;
+  --open: #8b7bc4;
+  --stale: #b8863f;
+  --verified: #e0c56a;
+  --warning: #c25b5b;
+
+  --ink: #e4e9e7;
+  --ink-muted: #93a09c;
+  --ink-faint: #64726e;
+
+  --font-text: ui-sans-serif, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Monospace is reserved for hashes, identifiers and timestamps, where
+     character alignment is functional. It is not used for labels. */
+  --font-data: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.1875rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+  --step-4: 2.75rem;
+
+  --measure: 64ch;
+  --gutter: 1.25rem;
+  --radius: 3px;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --step-3: 2.5rem;
+    --step-4: 3.75rem;
+    --gutter: 2rem;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--obsidian);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--document);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--document);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

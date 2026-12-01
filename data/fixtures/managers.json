@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mgr-fixture-lga-a",
+    "legal_name": "Example City Council (fixture)",
+    "display_name": "Example City Council",
+    "manager_type": "local_government",
+    "canonical_url": "https://council-a.example.invalid/"
+  },
+  {
+    "id": "mgr-fixture-lga-b",
+    "legal_name": "Second Example City Council (fixture)",
+    "display_name": "Second Example City Council",
+    "manager_type": "local_government",
+    "canonical_url": "https://council-b.example.invalid/"
+  },
+  {
+    "id": "mgr-fixture-water",
+    "legal_name": "Example Water Authority (fixture)",
+    "display_name": "Example Water Authority",
+    "manager_type": "water_authority",
+    "canonical_url": "https://water.example.invalid/"
+  }
+]

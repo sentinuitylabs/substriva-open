@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /app/
+Disallow: /api/institution/
+Disallow: /demo/
+
+Sitemap: https://substriva.com.au/sitemap.xml

@@ -1,0 +1,11 @@
+# Client-only routes are served the untouched app shell (dist/shell.html, noindex).
+# There is deliberately NO catch-all "/* /index.html 200": Cloudflare Pages applies _redirects rules even when a file
+# matches, so a catch-all would replace every pre-rendered public page with the homepage shell (the cause of the
+# empty, canonical-"/" pages crawlers saw before October 2026). Unmatched paths fall back to Pages' own
+# single-page-application handling (there is no top-level 404.html).
+# Rewrite targets must be the extensionless path. A target ending in ".html" is answered by Pages' pretty-URL
+# handling with a 308 to "/shell", which changes the address bar and breaks direct loads and refreshes.
+/place/*          /shell  200
+/manager/*        /shell  200
+
+/demo/maroondah /demo/sample-reserve 301

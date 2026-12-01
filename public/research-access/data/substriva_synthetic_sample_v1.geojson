@@ -1,0 +1,297 @@
+{
+  "type": "FeatureCollection",
+  "name": "SUBSTRIVA SYNTHETIC DEMONSTRATION DATA v1",
+  "notice": "SYNTHETIC DEMONSTRATION DATA. Fictional place, sources and custodians; geometry placed in open water so it cannot be read as a real site. No council or agency participation is implied. Context, not clearance. UNKNOWN remains UNKNOWN.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              145.5,
+              -39.5
+            ],
+            [
+              145.506,
+              -39.5
+            ],
+            [
+              145.506,
+              -39.504
+            ],
+            [
+              145.5,
+              -39.504
+            ],
+            [
+              145.5,
+              -39.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "feature_kind": "place",
+        "place_id": "SYN-PLACE-001",
+        "place_name": "Sample Reserve (fictional)",
+        "custodian": "Example Land Manager (fictional)",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.503,
+          -39.502
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0001",
+        "work_type": "boundary_reference",
+        "event_date": "2026-03-02",
+        "date_precision": "day",
+        "source_type": "document",
+        "source_title": "Sample reserve boundary note (fictional)",
+        "source_reference": "SYN-SRC-001",
+        "retrieved_at": "2026-09-01T02:10:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "published",
+        "uncertainty": "Boundary derived from a 1:25,000 reference layer; not surveyed.",
+        "unknown_fields": [],
+        "note": "Shows a published, dated, sourced record with its limits stated.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.502,
+          -39.501
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0002",
+        "work_type": "vegetation_works",
+        "event_date": "2026-04",
+        "date_precision": "month",
+        "source_type": "document",
+        "source_title": "Sample works schedule (fictional)",
+        "source_reference": "SYN-SRC-002",
+        "retrieved_at": "2026-09-01T02:12:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "published",
+        "uncertainty": "Month recorded; exact day not stated in source.",
+        "unknown_fields": [
+          "work_extent"
+        ],
+        "note": "Date precision is preserved rather than invented.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.504,
+          -39.503
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0003",
+        "work_type": "mulch_or_material_placement",
+        "event_date": "UNKNOWN",
+        "date_precision": "unknown",
+        "source_type": "field_observation",
+        "source_title": "Field note: material observed on path edge (fictional)",
+        "source_reference": "SYN-SRC-003",
+        "retrieved_at": "2026-09-03T05:40:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "unpublished",
+        "uncertainty": "Material source and placement date are not established by any source.",
+        "unknown_fields": [
+          "event_date",
+          "material_source"
+        ],
+        "note": "Reviewed does not mean public. Unknown fields stay UNKNOWN.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.501,
+          -39.502
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0004",
+        "work_type": "treatment_record",
+        "event_date": "2026-05-14",
+        "date_precision": "day",
+        "source_type": "document",
+        "source_title": "Sample treatment log entry (fictional)",
+        "source_reference": "SYN-SRC-004",
+        "retrieved_at": "2026-09-01T02:15:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "awaiting_review",
+        "publication_state": "unpublished",
+        "uncertainty": "Product and rate recorded in source; area treated not stated.",
+        "unknown_fields": [
+          "treated_area"
+        ],
+        "note": "Awaiting second-person review; not public.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.505,
+          -39.501
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0005",
+        "work_type": "treatment_record",
+        "event_date": "UNKNOWN",
+        "date_precision": "unknown",
+        "source_type": "none_located",
+        "source_title": "No relevant public record located in the sources checked (fictional)",
+        "source_reference": "NONE_LOCATED",
+        "retrieved_at": "2026-09-05T00:00:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "published",
+        "uncertainty": "We did not locate a relevant record in the sources checked. This is not evidence that nothing occurred.",
+        "unknown_fields": [
+          "work_type_detail",
+          "event_date"
+        ],
+        "note": "A nil result is recorded, but it does not become a claim of 'no treatment'.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.502,
+          -39.503
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0006",
+        "work_type": "vegetation_works",
+        "event_date": "2025-11-20",
+        "date_precision": "day",
+        "source_type": "document",
+        "source_title": "Sample contractor completion note (fictional)",
+        "source_reference": "SYN-SRC-005",
+        "retrieved_at": "2026-09-02T03:00:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "withheld_by_publisher",
+        "uncertainty": "Source is authoritative; publisher chose not to release.",
+        "unknown_fields": [],
+        "note": "The publisher decides; withholding is a valid outcome.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.502,
+          -39.501
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0007",
+        "work_type": "correction",
+        "event_date": "2026-09-10",
+        "date_precision": "day",
+        "source_type": "document",
+        "source_title": "Correction to SYN-REC-0002 work extent (fictional)",
+        "source_reference": "SYN-SRC-006",
+        "retrieved_at": "2026-09-10T01:00:00Z",
+        "custodian": "Example Land Manager (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "published",
+        "uncertainty": "Supersedes the earlier version; the original remains visible in history.",
+        "unknown_fields": [],
+        "note": "Corrections create a new version; nothing is edited in place.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.505,
+          -39.503
+        ]
+      },
+      "properties": {
+        "synthetic": true,
+        "place_id": "SYN-PLACE-001",
+        "record_id": "SYN-REC-0008",
+        "work_type": "survey_observation",
+        "event_date": "2026-08",
+        "date_precision": "month",
+        "source_type": "third_party_dataset",
+        "source_title": "Sample external dataset extract (fictional)",
+        "source_reference": "SYN-SRC-007",
+        "retrieved_at": "2026-09-04T09:20:00Z",
+        "custodian": "Example External Custodian (fictional)",
+        "review_state": "reviewed",
+        "publication_state": "published",
+        "uncertainty": "Different custodian; licence and coverage stated by that custodian.",
+        "unknown_fields": [
+          "custodian_contact"
+        ],
+        "note": "Evidence from another custodian is shown alongside, not merged into, the land manager's record.",
+        "feature_kind": "record",
+        "location_is_fictional": true
+      }
+    }
+  ]
+}

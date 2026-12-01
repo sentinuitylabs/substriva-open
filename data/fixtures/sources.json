@@ -1,0 +1,57 @@
+[
+  {
+    "id": "src-fixture-001",
+    "title": "Weed Management Plan 2025-2028 (fixture document)",
+    "publisher": "Example City Council",
+    "url": "https://council-a.example.invalid/documents/weed-management-plan",
+    "publication_date": "2025-11-03",
+    "retrieved_at": "2026-09-01T04:12:00Z",
+    "content_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
+    "source_type": "policy_document",
+    "archived_reference": null
+  },
+  {
+    "id": "src-fixture-002",
+    "title": "Open Space Asset Register extract (fixture document)",
+    "publisher": "Example City Council",
+    "url": "https://council-a.example.invalid/data/open-space-register",
+    "publication_date": "2024-02-19",
+    "retrieved_at": "2026-09-01T04:18:00Z",
+    "content_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000002",
+    "source_type": "dataset",
+    "archived_reference": null
+  },
+  {
+    "id": "src-fixture-003",
+    "title": "Waterway Corridor Maintenance Statement (fixture document)",
+    "publisher": "Example Water Authority",
+    "url": "https://water.example.invalid/corridor-maintenance",
+    "publication_date": "2021-06-30",
+    "retrieved_at": "2026-09-01T04:25:00Z",
+    "content_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000003",
+    "source_type": "agency_publication",
+    "archived_reference": null
+  },
+  {
+    "id": "src-fixture-004",
+    "title": "Council Meeting Minutes, Item 7.3 (fixture document)",
+    "publisher": "Second Example City Council",
+    "url": "https://council-b.example.invalid/minutes/2026-04",
+    "publication_date": "2026-04-14",
+    "retrieved_at": "2026-09-02T22:40:00Z",
+    "content_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000004",
+    "source_type": "meeting_minutes",
+    "archived_reference": null
+  },
+  {
+    "id": "src-fixture-005",
+    "title": "Revegetation Program Update (fixture document)",
+    "publisher": "Second Example City Council",
+    "url": "https://council-b.example.invalid/revegetation-update",
+    "publication_date": null,
+    "retrieved_at": "2026-09-02T22:55:00Z",
+    "content_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000005",
+    "source_type": "council_publication",
+    "archived_reference": null
+  }
+]

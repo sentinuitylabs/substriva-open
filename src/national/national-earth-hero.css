@@ -1,0 +1,51 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/* Scoped to the national explorer; existing workbench and evidence panels remain intact. */
+.earth-explorer{position:relative;isolation:isolate;overflow:hidden;width:100%;border:1px solid #29363c;border-radius:24px;background:#060b10;color:#f3f5f8;box-shadow:0 28px 70px #0006;font-family:inherit}
+.earth-explorer-heading{padding:30px 32px 0;position:relative;z-index:3;pointer-events:none}
+.earth-eyebrow{font-size:10px;letter-spacing:.18em;color:#a7ced5;font-weight:700}
+.earth-explorer-heading h2{margin:12px 0 10px!important;font-size:clamp(30px,4.5vw,58px)!important;line-height:1.04!important;letter-spacing:-.045em;white-space:pre-line;font-weight:600!important;color:#f4f7fa!important;max-width:740px}
+.earth-explorer-heading p{font-size:14px;line-height:1.5;color:#a8b7c3;margin:0}
+.earth-stage{position:relative;height:clamp(390px,49vw,600px);overflow:hidden;background:radial-gradient(ellipse at 52% 52%,#102b3833,transparent 65%)}
+.earth-context-image,.earth-canvas-host,.earth-stage-shade,.earth-map-nodes,.earth-leaders{position:absolute;inset:0;width:100%;height:100%}
+.earth-context-image{object-fit:cover;opacity:.88;transition:opacity .4s}
+.earth-canvas-host canvas{display:block;width:100%;height:100%}
+.is-ready .earth-context-image{opacity:0;pointer-events:none}
+.is-fallback .earth-canvas-host{display:none}
+.earth-stage-shade{pointer-events:none;background:linear-gradient(180deg,#060b1044,transparent 20%,transparent 75%,#060b10);z-index:1}
+.earth-leaders{z-index:2;pointer-events:none;overflow:visible}
+.earth-leaders line{stroke:#bdcdd97a;stroke-width:1}
+.earth-map-nodes{z-index:3;pointer-events:none}
+.earth-node{position:absolute;transform:translate(-50%,-50%);display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;min-width:48px;padding:8px 10px;border:1px solid #a9c3cf70;border-radius:30px;background:#06111bcc;color:#eff5ff;font-family:inherit;font-weight:700;font-size:11px;line-height:1;letter-spacing:.05em;cursor:pointer;pointer-events:auto;box-shadow:0 5px 22px #0005;backdrop-filter:blur(8px)}
+.earth-node span{width:5px;height:5px;background:#d6ecf3;border-radius:50%;box-shadow:0 0 9px #a0e9ff99}
+.earth-node[aria-pressed=true]{background:#311454;border-color:#b775ff;color:#fff;box-shadow:0 0 25px #9b46ff55}
+.earth-node[aria-pressed=true] span{background:#bf8bff}
+.earth-node:hover,.earth-region-strip button:hover,.earth-view-controls button:hover{border-color:#83dce9;background:#16313e}
+.earth-explorer button:focus-visible{outline:3px solid #a6efff;outline-offset:3px}
+.is-fallback.is-regional .earth-map-nodes,.is-loading.is-regional .earth-map-nodes{display:none}
+.is-fallback .earth-leaders,.is-loading .earth-leaders{display:none}
+.is-fallback.is-national .earth-node-ACT,.is-loading.is-national .earth-node-ACT{margin-left:28px;margin-top:8px}
+.is-fallback.is-national .earth-node-VIC,.is-loading.is-national .earth-node-VIC{margin-left:-25px;margin-top:12px}
+.earth-view-controls{position:absolute;z-index:4;left:24px;top:20px;right:24px;display:flex;justify-content:space-between;gap:12px}
+.earth-view-controls button{font:inherit;font-size:12px;font-weight:600;color:#e8f3fc;border:1px solid #6a8b9e88;background:#071018d9;border-radius:8px;padding:12px 16px;min-height:44px;cursor:pointer;backdrop-filter:blur(8px)}
+.earth-mode{margin-left:auto}
+.earth-image-note{position:absolute;bottom:10px;left:24px;right:24px;z-index:4;display:flex;justify-content:space-between;gap:12px;color:#b3c4d0;font-size:9px;letter-spacing:.07em;pointer-events:none}
+.earth-image-note span{letter-spacing:0;text-align:right}
+.earth-explorer-footer{padding:20px 32px 24px;background:linear-gradient(180deg,#09101a,#0b111a);border-top:1px solid #29363c}
+.earth-region-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.earth-region-strip button{flex:1 0 48px;min-height:44px;border:1px solid #344350;border-radius:8px;background:#111b26;color:#cbd9e5;font-family:inherit;font-weight:600;font-size:12px;line-height:1;cursor:pointer;padding:12px 8px}
+.earth-region-strip button[aria-pressed=true]{border-color:#b475f6;background:#2b1745;color:#fff}
+.earth-explorer-footer p{color:#a4b5c3;font-size:12px;line-height:1.5;margin:14px 0 0}
+/* Override the legacy fixed hero height and ensure cards remain usable on phones. */
+.national-earth-hero.earth-explorer{min-height:0}
+.na-map:has(.earth-explorer){min-width:0}
+.na:has(.earth-explorer) .na-list{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.na:has(.earth-explorer) .na-pick{min-height:64px}
+@media(max-width:640px){.earth-explorer{border-radius:18px}.earth-explorer-heading{padding:24px 20px 0}.earth-explorer-heading h2{font-size:34px!important}.earth-explorer-heading p{font-size:13px}.earth-stage{height:390px}.earth-explorer-footer{padding:18px 20px 22px}.earth-region-strip{gap:7px}.earth-region-strip button{flex-basis:calc(25% - 7px)}.earth-view-controls{left:16px;right:16px;top:14px}.earth-view-controls button{font-size:11px;padding:10px 12px}.earth-image-note{left:18px;right:18px;flex-direction:column;gap:3px}.earth-image-note span{text-align:left}.earth-node{font-size:10px;min-width:44px;padding:8px}.na:has(.earth-explorer) .na-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.earth-explorer *{transition:none!important;scroll-behavior:auto!important}}
+
+.na-map .earth-explorer .earth-leaders{position:absolute;height:100%;overflow:visible;background:none}
+.na:has(.earth-explorer).na-full{grid-template-columns:1fr}

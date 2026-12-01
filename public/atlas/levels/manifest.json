@@ -1,0 +1,279 @@
+{
+  "builder": "tools/spatial/build_spatial.py@1.0.0",
+  "hierarchy": [
+    "australia",
+    "victoria",
+    "maroondah",
+    "site"
+  ],
+  "levels": [
+    {
+      "bbox": [
+        112.92,
+        -43.63,
+        153.63,
+        -9.24
+      ],
+      "bytes": 38812,
+      "coverage": "NAVIGATION_ONLY",
+      "coverage_note": "Outlines for navigation. There is no national land-manager dataset and none is implied.",
+      "feature_count": 8,
+      "file": "/atlas/levels/australia.geojson",
+      "label": "Australia",
+      "level": "australia",
+      "retrieved_at_oldest": "2026-09-30T00:50:37+00:00",
+      "sha256": "c5d688fbdf1094ec20a350901162b8f5b2707d169039761001dd5ee9a197be8d",
+      "sources": [
+        {
+          "attribution": "Made with Natural Earth.",
+          "custodian": "Natural Earth (community project)",
+          "custodian_version": null,
+          "id": "ne_admin1_v5_1_2",
+          "input_sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+          "legal_status": "CARTOGRAPHIC_APPROXIMATION",
+          "legal_status_note": "Navigation outline of states and territories at 1:10m. Not an administrative, statistical or cadastral boundary.",
+          "licence": "Public domain",
+          "name": "Natural Earth 1:10m Admin-1 states and provinces, v5.1.2",
+          "retrieved_at": "2026-09-30T00:50:37+00:00",
+          "role": "State/territory navigation outline",
+          "service": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson",
+          "stale_after": "2036-09-27T00:50:37+00:00",
+          "type_name": null
+        }
+      ],
+      "stale_after": "2036-09-27T00:50:37+00:00",
+      "status": "READY",
+      "tolerance": "Douglas-Peucker 0.03 deg (~3 km; ACT 0.004 deg), 2-3 dp"
+    },
+    {
+      "bbox": [
+        140.967,
+        -39.145,
+        149.972,
+        -33.986
+      ],
+      "bytes": 16301,
+      "coverage": "STATEWIDE_TILED",
+      "feature_count": 2,
+      "file": "/atlas/levels/victoria.geojson",
+      "label": "Victoria",
+      "level": "victoria",
+      "retrieved_at_oldest": "2026-09-30T00:50:37+00:00",
+      "sha256": "3b6bac7d2dbf03c26776213de7e436f4d26f6fba917a8cd561efc9373bd81d3f",
+      "sources": [
+        {
+          "attribution": "Made with Natural Earth.",
+          "custodian": "Natural Earth (community project)",
+          "custodian_version": null,
+          "id": "ne_admin1_v5_1_2",
+          "input_sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+          "legal_status": "CARTOGRAPHIC_APPROXIMATION",
+          "legal_status_note": "Navigation outline of states and territories at 1:10m. Not an administrative, statistical or cadastral boundary.",
+          "licence": "Public domain",
+          "name": "Natural Earth 1:10m Admin-1 states and provinces, v5.1.2",
+          "retrieved_at": "2026-09-30T00:50:37+00:00",
+          "role": "Victoria outline (navigation)",
+          "service": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson",
+          "stale_after": "2036-09-27T00:50:37+00:00",
+          "type_name": null
+        },
+        {
+          "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25) Generalised, used under CC BY 4.0.",
+          "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+          "custodian_version": "2026-06-29T00:00:00Z",
+          "id": "plm25_generalised",
+          "input_sha256": "8c509a15bdcb946463e17a53b6c78400188ae45ea16c2948f4b035c201f988f1",
+          "legal_status": "PUBLIC_LAND_MANAGEMENT_GENERALISED_1_100000",
+          "legal_status_note": "Custodian-generalised for 1:100,000 use, dissolved by management category. Correct for statewide zoom; never used for site- or parcel-level statements.",
+          "licence": "CC BY 4.0",
+          "name": "Public Land Management (PLM25) Generalised",
+          "retrieved_at": "2026-09-30T06:22:56+00:00",
+          "role": "Vector tiles: victoria_public_land",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2027-01-28T06:22:56+00:00",
+          "type_name": "open-data-platform:plmgen"
+        },
+        {
+          "attribution": "© State of Victoria (Department of Transport and Planning). Vicmap Admin, used under CC BY 4.0. The State of Victoria does not endorse Substriva.",
+          "custodian": "Department of Transport and Planning (Victoria)",
+          "custodian_version": "2024-10-10T07:07:47Z",
+          "id": "vicmap_admin_lga_polygon",
+          "input_sha256": "9ba58ad702d78bfe954aaa5609bf01eaf00da8906fcf0c58d3520592a9f7ae4a",
+          "legal_status": "ADMINISTRATIVE_BOUNDARY_ALIGNED_TO_PROPERTY",
+          "legal_status_note": "Authoritative Victorian administrative boundary aligned to the property layer. It is the municipal boundary as Vicmap records it, not a survey. Use it for context, not for legal determinations.",
+          "licence": "CC BY 4.0",
+          "name": "Vicmap Admin - Local Government Area (LGA) Polygon Aligned to Property",
+          "retrieved_at": "2026-09-30T02:37:00+00:00",
+          "role": "Maroondah locator",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2026-12-29T02:37:00+00:00",
+          "type_name": "open-data-platform:lga_polygon"
+        }
+      ],
+      "stale_after": "2026-12-29T02:37:00+00:00",
+      "status": "READY",
+      "tiles": {
+        "adaptive_tiles": [
+          {
+            "simplify_tolerance_m": 611.5,
+            "tile": "5/28/19"
+          },
+          {
+            "simplify_tolerance_m": 305.75,
+            "tile": "6/57/39"
+          },
+          {
+            "simplify_tolerance_m": 305.75,
+            "tile": "7/115/78"
+          }
+        ],
+        "bounds": [
+          140.962128,
+          -39.186119,
+          150.034311,
+          -33.981271
+        ],
+        "bytes": 13737111,
+        "file": "/atlas/tiles/victoria_public_land.pmtiles",
+        "largest_tile": "8/230/156",
+        "largest_tile_bytes": 233400,
+        "layer": "public_land",
+        "max_tile_bytes_budget": 256000,
+        "maxzoom": 11,
+        "minzoom": 5,
+        "name": "victoria_public_land",
+        "per_zoom": [
+          {
+            "simplify_tolerance_m": 305.75,
+            "tiles": 2,
+            "zoom": 5
+          },
+          {
+            "simplify_tolerance_m": 152.87,
+            "tiles": 4,
+            "zoom": 6
+          },
+          {
+            "simplify_tolerance_m": 76.44,
+            "tiles": 11,
+            "zoom": 7
+          },
+          {
+            "simplify_tolerance_m": 38.22,
+            "tiles": 29,
+            "zoom": 8
+          },
+          {
+            "simplify_tolerance_m": 19.11,
+            "tiles": 88,
+            "zoom": 9
+          },
+          {
+            "simplify_tolerance_m": 9.55,
+            "tiles": 301,
+            "zoom": 10
+          },
+          {
+            "simplify_tolerance_m": 4.78,
+            "tiles": 1075,
+            "zoom": 11
+          }
+        ],
+        "sha256": "9f1ba1bf39201e2ab3cbdf6f05b7df8e961f1fda52a31f30c219c5b45125b8f1",
+        "source_feature_count": 68034,
+        "sources": [
+          {
+            "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25) Generalised, used under CC BY 4.0.",
+            "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+            "custodian_version": "2026-06-29T00:00:00Z",
+            "id": "plm25_generalised",
+            "input_sha256": "8c509a15bdcb946463e17a53b6c78400188ae45ea16c2948f4b035c201f988f1",
+            "legal_status": "PUBLIC_LAND_MANAGEMENT_GENERALISED_1_100000",
+            "legal_status_note": "Custodian-generalised for 1:100,000 use, dissolved by management category. Correct for statewide zoom; never used for site- or parcel-level statements.",
+            "licence": "CC BY 4.0",
+            "name": "Public Land Management (PLM25) Generalised",
+            "retrieved_at": "2026-09-30T06:22:56+00:00",
+            "role": "Vector tiles: victoria_public_land",
+            "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+            "stale_after": "2027-01-28T06:22:56+00:00",
+            "type_name": "open-data-platform:plmgen"
+          }
+        ],
+        "tile_count": 1510,
+        "toolchain": {
+          "geos": "3.13.1",
+          "mapbox_vector_tile": "2.2.0",
+          "pmtiles": "3.8.1",
+          "python": "3.11.9",
+          "shapely": "2.1.2"
+        }
+      },
+      "tolerance": "Outline 0.002 deg (~200 m), 3 dp"
+    },
+    {
+      "bbox": [
+        145.21063,
+        -37.84513,
+        145.31873,
+        -37.76183
+      ],
+      "bytes": 321235,
+      "coverage": "FULL_MUNICIPALITY",
+      "feature_count": 103,
+      "file": "/atlas/levels/maroondah.geojson",
+      "label": "Maroondah (municipality)",
+      "level": "maroondah",
+      "retrieved_at_oldest": "2026-09-30T02:37:00+00:00",
+      "sha256": "47f05c9db9eb430027cd3ac2e6dd6475d346d60da0599e8d3716b8ba15b9715b",
+      "sources": [
+        {
+          "attribution": "© State of Victoria (Department of Transport and Planning). Vicmap Admin, used under CC BY 4.0. The State of Victoria does not endorse Substriva.",
+          "custodian": "Department of Transport and Planning (Victoria)",
+          "custodian_version": "2024-10-10T07:07:47Z",
+          "id": "vicmap_admin_lga_polygon",
+          "input_sha256": "9ba58ad702d78bfe954aaa5609bf01eaf00da8906fcf0c58d3520592a9f7ae4a",
+          "legal_status": "ADMINISTRATIVE_BOUNDARY_ALIGNED_TO_PROPERTY",
+          "legal_status_note": "Authoritative Victorian administrative boundary aligned to the property layer. It is the municipal boundary as Vicmap records it, not a survey. Use it for context, not for legal determinations.",
+          "licence": "CC BY 4.0",
+          "name": "Vicmap Admin - Local Government Area (LGA) Polygon Aligned to Property",
+          "retrieved_at": "2026-09-30T02:37:00+00:00",
+          "role": "Authoritative municipal boundary",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2026-12-29T02:37:00+00:00",
+          "type_name": "open-data-platform:lga_polygon"
+        },
+        {
+          "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25), used under CC BY 4.0. The State of Victoria does not endorse Substriva or verify its conclusions.",
+          "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+          "custodian_version": "2026-09-29T00:00:00Z",
+          "id": "plm25",
+          "input_sha256": "5ab39c27ddae8f217d479668bd0b69a331ac1ca59bc49938d81bcb163a24a894",
+          "legal_status": "PUBLIC_LAND_MANAGEMENT_1_25000",
+          "legal_status_note": "Geometry is authoritative at 1:25,000 source scale; no metre-level positional accuracy is stated. The land-manager ATTRIBUTE carries a custodian caveat and is not authoritative.",
+          "licence": "CC BY 4.0",
+          "name": "Public Land Management (PLM25)",
+          "retrieved_at": "2026-09-30T02:37:00+00:00",
+          "role": "Public land parcels recorded in Maroondah (full municipality)",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2026-12-29T02:37:00+00:00",
+          "type_name": "open-data-platform:plm25"
+        }
+      ],
+      "stale_after": "2026-12-29T02:37:00+00:00",
+      "status": "READY",
+      "tolerance": "No simplification; 6 dp (~0.1 m, below source accuracy)"
+    },
+    {
+      "coverage": "SYNTHETIC_NOT_GEOREFERENCED",
+      "coverage_note": "The demo site is invented and drawn in a local metre grid. It is not placed on any real land.",
+      "file": null,
+      "label": "Demo site",
+      "level": "site",
+      "publishable": false,
+      "status": "SYNTHETIC"
+    }
+  ],
+  "manifest": "substriva-atlas-levels",
+  "source_registry_sha256": "f388b2ba4c2daaef86f7ae59db6325d2309c9763af244918286f28816b651f1b",
+  "version": 1
+}

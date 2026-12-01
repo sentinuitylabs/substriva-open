@@ -1,0 +1,135 @@
+{
+  "name": "eastern_benchmark",
+  "source_snapshot": "eastern_benchmark_2026-09-07.json",
+  "source_hash": "sha256:4572877b451c6a28fc9dc62e698c55a65fa45747ad57679a0197d5d727d3f47c",
+  "feature_count": 170,
+  "benchmark_count": 10,
+  "cases": [
+    {
+      "benchmark_case": "parks_victoria",
+      "source_feature_id": "plm25.57619",
+      "name": "WARRANDYTE STATE PARK",
+      "lga_context": "NILLUMBIK",
+      "source_manager_group": "PARKS VICTORIA",
+      "source_manager_specific": "PARKS VICTORIA",
+      "manager_name": "PARKS VICTORIA",
+      "manager_confidence": "SPATIAL_ATTRIBUTE_WITH_CUSTODIAN_CAVEAT",
+      "resolution_state": "ATTRIBUTED_CAVEATED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "deeca_water_frontage",
+      "source_feature_id": "plm25.43430",
+      "name": "MULLUM MULLUM CREEK WATER FRONTAGE",
+      "lga_context": "MAROONDAH",
+      "source_manager_group": "DEECA",
+      "source_manager_specific": "DEECA",
+      "manager_name": "DEECA",
+      "manager_confidence": "SPATIAL_ATTRIBUTE_WITH_CUSTODIAN_CAVEAT",
+      "resolution_state": "ATTRIBUTED_CAVEATED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "committee_or_council_unresolved",
+      "source_feature_id": "plm25.43388",
+      "name": "MULLUM MULLUM CREEK WATER FRONTAGE",
+      "lga_context": "MAROONDAH",
+      "source_manager_group": "COM COUNCIL",
+      "source_manager_specific": "COM COUNCIL",
+      "manager_name": null,
+      "manager_confidence": "UNRESOLVED",
+      "resolution_state": "SPECIFIC_MANAGER_UNRESOLVED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "blank_manager",
+      "source_feature_id": "plm25.18189",
+      "name": "MULLUM MULLUM CREEK FRONTAGE",
+      "lga_context": "MANNINGHAM",
+      "source_manager_group": "",
+      "source_manager_specific": "",
+      "manager_name": null,
+      "manager_confidence": "UNRESOLVED",
+      "resolution_state": "UNRESOLVED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "education",
+      "source_feature_id": "plm25.57564",
+      "name": "WARRANDYTE PRIMARY SCHOOL NO. 12",
+      "lga_context": "MANNINGHAM",
+      "source_manager_group": "OTHER GOV DEPT",
+      "source_manager_specific": "DEPT OF EDUCATION",
+      "manager_name": "DEPT OF EDUCATION",
+      "manager_confidence": "SPATIAL_ATTRIBUTE_WITH_CUSTODIAN_CAVEAT",
+      "resolution_state": "ATTRIBUTED_CAVEATED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "justice",
+      "source_feature_id": "plm25.29223",
+      "name": "CROYDON POLICE STATION",
+      "lga_context": "MAROONDAH",
+      "source_manager_group": "OTHER GOV DEPT",
+      "source_manager_specific": "Dept of Justice and Community",
+      "manager_name": "Dept of Justice and Community",
+      "manager_confidence": "SPATIAL_ATTRIBUTE_WITH_CUSTODIAN_CAVEAT",
+      "resolution_state": "ATTRIBUTED_CAVEATED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "health",
+      "source_feature_id": "plm25.20446",
+      "name": "ANDERSON CREEK CEMETERY",
+      "lga_context": "MANNINGHAM",
+      "source_manager_group": "OTHER GOV DEPT",
+      "source_manager_specific": "Dept of Health",
+      "manager_name": "Dept of Health",
+      "manager_confidence": "SPATIAL_ATTRIBUTE_WITH_CUSTODIAN_CAVEAT",
+      "resolution_state": "ATTRIBUTED_CAVEATED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "statutory_authority",
+      "source_feature_id": "plm25.38639",
+      "name": "LILYDALE RAILWAY",
+      "lga_context": "MAROONDAH",
+      "source_manager_group": "OTHER",
+      "source_manager_specific": "STATUTORY AUTHORITY",
+      "manager_name": null,
+      "manager_confidence": "UNRESOLVED",
+      "resolution_state": "UNRESOLVED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "community_use",
+      "source_feature_id": "plm25.57556",
+      "name": "WARRANDYTE CHILDRENS SERVICES CENTRE",
+      "lga_context": "MANNINGHAM",
+      "source_manager_group": "COM COUNCIL",
+      "source_manager_specific": "COM COUNCIL",
+      "manager_name": null,
+      "manager_confidence": "UNRESOLVED",
+      "resolution_state": "SPECIFIC_MANAGER_UNRESOLVED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    },
+    {
+      "benchmark_case": "water_frontage_other_lga",
+      "source_feature_id": "plm25.20770",
+      "name": "YARRA RIVER FRONTAGE - METRO MELBOURNE",
+      "lga_context": "NILLUMBIK",
+      "source_manager_group": "",
+      "source_manager_specific": "",
+      "manager_name": null,
+      "manager_confidence": "UNRESOLVED",
+      "resolution_state": "UNRESOLVED",
+      "why": "Tests that the resolver preserves PLM25's manager assertion without converting LGA containment into management."
+    }
+  ],
+  "invariants": [
+    "LGA containment is never used to infer a manager.",
+    "COM COUNCIL does not resolve to the containing LGA council.",
+    "PLM25 manager names remain caveated until corroborated by stronger evidence.",
+    "Map state describes resolution/evidence only, never safety or treatment condition."
+  ]
+}

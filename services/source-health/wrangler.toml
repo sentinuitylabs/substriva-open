@@ -1,0 +1,22 @@
+# Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+# If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+name = "substriva-source-health"
+main = "worker/source-health-worker.mjs"
+compatibility_date = "2026-09-01"
+workers_dev = true
+
+[vars]
+WORKER_REF = "substriva-source-health/2026-09-26-v1"
+
+# Repaired 11 Oct 2026: this block had been replaced by a shell-substitution artefact ("$1" + database id),
+# which is not valid TOML, so the Worker could not be deployed from this file. Same database as PARTNERS_DB
+# in wrangler.toml / wrangler.migrations.toml. Confirm against the deployed Worker before the next deploy.
+[[d1_databases]]
+binding = "PARTNERS_DB"
+database_name = "substriva-partners"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[triggers]
+crons = ["0 22 * * *"]
+

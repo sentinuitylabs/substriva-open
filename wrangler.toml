@@ -1,0 +1,53 @@
+﻿# Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+# If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+name = "substriva"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-09-01"
+
+# Correction storage. Create with:
+#   npx wrangler d1 create substriva-corrections
+# then paste the returned database_id below and uncomment.
+# [[d1_databases]]
+# binding = "CORRECTIONS_DB"
+# database_name = "substriva-corrections"
+# database_id = "PASTE_ID_HERE"
+
+
+[[d1_databases]]
+binding = "COMMUNITY_EVIDENCE_DB"
+database_name = "substriva-community-evidence"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "COMMUNITY_MEDIA"
+bucket_name = "substriva-community-media"
+
+# ---------------------------------------------------------------------------
+# Institutional slice (src/institution/*). The SAME production D1 database the
+# source-health Worker and wrangler.migrations.toml already bind - not a new one.
+# Public routes (/api/sources, /api/coverage, /api/public/events) read it
+# read-only; /api/institution/* additionally requires a verified Access JWT.
+# ---------------------------------------------------------------------------
+[[d1_databases]]
+binding = "PARTNERS_DB"
+database_name = "substriva-partners"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# EXTERNAL CONFIGURATION REQUIRED (set in the Pages project, never committed):
+#   ACCESS_TEAM_DOMAIN = "https://<your-team>.cloudflareaccess.com"
+#   ACCESS_AUD         = "<Access application AUD tag>"
+#   BUILD_REF          = "<release identifier>"
+# Until both ACCESS_* are set, every /api/institution/* request returns
+# 503 EXTERNAL_CONFIGURATION_REQUIRED. The public site is unaffected.
+
+[vars]
+RATE_LIMITS_REQUIRED = "false"
+PUBLIC_CANONICAL_HOST = "substriva.com.au"
+VITE_CONTACT_EMAIL = "substriva@gmail.com"
+VITE_PILOT_CONTACT_EMAIL = "substriva@gmail.com"
+VITE_PRIVACY_CONTACT_EMAIL = "substriva@gmail.com"
+VITE_SECURITY_CONTACT_EMAIL = "substriva@gmail.com"
+
+# Cloudflare Pages does not accept native Workers [[ratelimits]] bindings.
+# Anonymous community evidence is protected by canonical-host enforcement + Turnstile + zone WAF rate limiting.

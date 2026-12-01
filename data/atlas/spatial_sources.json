@@ -1,0 +1,105 @@
+{
+  "registry_version": "0.3",
+  "compiled_at": "2026-09-07",
+  "read_this_first": "Licence terms were read from the dataset listings on 7 September 2026 and are recorded here so attribution is generated from data rather than remembered. Terms change. Re-check before each release. Not every Vicmap product is openly licensed \u2014 two encountered during this check are All Rights Reserved and are listed under excluded.",
+  "datasets": [
+    {
+      "id": "plm25",
+      "name": "Public Land Management (PLM25)",
+      "custodian": "Department of Energy, Environment and Climate Action",
+      "licence": "CC BY 4.0 International",
+      "licence_note": "Listed as CC BY 3.0 AU on data.gov.au and CC BY 4.0 International on the SHP resource at discover.data.vic.gov.au. Both permit redistribution and derived works with attribution. Treat the stricter attribution requirement as binding.",
+      "attribution_required": "\u00a9 The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25), used under CC BY.",
+      "scale": "1:25000",
+      "provides": [
+        "public land polygons",
+        "primary management",
+        "land manager",
+        "committee of management presence"
+      ],
+      "role": "PRIMARY \u2014 this is the dataset that answers 'who manages this land'",
+      "custodian_caveat": "DEECA's own metadata states: parks and reserves take their land manager from PRIMS; remaining parcels take it from the Portal database and CL tenure. Those sources have known issues and the custodian advises using the land manager information with care and checking where possible.",
+      "caveat_consequence": "The GEOMETRY is authoritative. The MANAGER ATTRIBUTE is not, by the custodian's own account. These must carry separate confidence values.",
+      "endpoints": {
+        "wms": "https://opendata.maps.vic.gov.au/geoserver/wms",
+        "layer": "open-data-platform:plm25",
+        "download": "https://datashare.maps.vic.gov.au/search?md=7cb9cfb1-86ff-5432-bf9b-e3070d04f507"
+      },
+      "source_scale": 25000,
+      "positional_accuracy_m": null,
+      "precision_wording": "Authoritative 1:25,000 source geometry",
+      "precision_note": "Map scale is not positional accuracy. The custodian metadata describes polygons derived from Vicmap parcels, National Parks Act certified plans and 1:25,000 topography, and does not state a single metre tolerance. Do not publish a metre-level guarantee that the source does not give."
+    },
+    {
+      "id": "vicmap_crown_land_tenure",
+      "name": "Vicmap Crown Land Tenure",
+      "custodian": "Department of Transport and Planning",
+      "licence": "CC BY 3.0 Australia",
+      "attribution_required": "\u00a9 The State of Victoria, Department of Transport and Planning. Vicmap Crown Land Tenure, used under CC BY 3.0 AU.",
+      "provides": [
+        "reserve status",
+        "reserve management",
+        "licences and leases over Crown land",
+        "government roads"
+      ],
+      "role": "SUPPORTING \u2014 corroborates reserve status and committee arrangements",
+      "custodian_caveat": "Describes private use of Crown land and Crown roads. A tenure record shows a licence or lease exists; it does not by itself establish day-to-day land management responsibility."
+    },
+    {
+      "id": "vicmap_admin",
+      "name": "Vicmap Admin (LGA boundaries)",
+      "custodian": "Department of Transport and Planning",
+      "licence": "CC BY (Vicmap open data)",
+      "attribution_required": "\u00a9 The State of Victoria, Department of Transport and Planning. Vicmap Admin, used under CC BY.",
+      "provides": [
+        "local government area boundaries"
+      ],
+      "role": "CONTEXT ONLY",
+      "custodian_caveat": "An LGA boundary says which municipality a point sits inside. It does not say the council manages the land at that point. Parks Victoria, Melbourne Water, DTP and committees of management all hold land inside council boundaries.",
+      "caveat_consequence": "Never resolve a manager from LGA containment. This is the single most likely wrong answer the Atlas could give."
+    },
+    {
+      "id": "wfs_service_terms",
+      "name": "Open Data Platform WFS/WMS service",
+      "custodian": "DEECA / DTP",
+      "licence": "Service access; data licensing is per dataset",
+      "attribution_required": "Attribute the underlying dataset, not the service.",
+      "role": "ACCESS",
+      "observed_2026_09_07": {
+        "endpoint": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+        "version": "WFS 2.0.0",
+        "count_default": 5000,
+        "output_formats_include": [
+          "application/json",
+          "csv",
+          "gml32",
+          "SHAPE-ZIP"
+        ],
+        "ows_fees": "(empty in GetCapabilities)",
+        "ows_access_constraints": "(empty in GetCapabilities)"
+      },
+      "custodian_caveat": "GetCapabilities declares no fees and no access constraints. That is not the same as a published acceptable-use policy. Prefer a locally ingested snapshot over a live public dependency until service terms are confirmed in writing."
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Vicmap Basemaps Image+",
+      "reason": "All rights reserved. Not usable as a base layer without a separate agreement."
+    },
+    {
+      "name": "Vicmap Elevation 1m DEM",
+      "reason": "All rights reserved. The 10m DEM is CC BY 4.0 and may be used instead."
+    }
+  ],
+  "obligations": [
+    "Attribution must be visible wherever derived data is displayed, not buried in a licence page.",
+    "CC BY permits redistribution and derived works, so serving derived manager-resolution data through a public API is permitted with attribution.",
+    "Attribution must not imply the custodian endorses Substriva or has verified its conclusions.",
+    "Where Substriva's resolution disagrees with the source, the source must still be cited and the disagreement shown."
+  ],
+  "unresolved_before_production": [
+    "Confirm the current PLM25 release date. Listings show data last updated 19 September 2025 with a reference period ending 2019-07-02; those are different things and the currency of the manager attribute matters.",
+    "Confirm whether the WMS endpoint has usage limits or an acceptable-use policy separate from the data licence.",
+    "Australian legal review of the attribution wording before any public API launch."
+  ]
+}

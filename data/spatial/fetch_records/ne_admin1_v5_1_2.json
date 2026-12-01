@@ -1,0 +1,19 @@
+{
+  "custodian": "Natural Earth (community project)",
+  "id": "ne_admin1_v5_1_2",
+  "licence": "Public domain",
+  "raw_file": "data/spatial/raw/ne_admin1_v5_1_2.json",
+  "raw_sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+  "requests": [
+    {
+      "bytes": 40726851,
+      "content_type": "text/plain; charset=utf-8",
+      "last_modified": null,
+      "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson"
+    }
+  ],
+  "retrieved_at": "2026-09-30T00:50:37+00:00",
+  "tool": "substriva-spatial-fetch/1.0.0"
+}

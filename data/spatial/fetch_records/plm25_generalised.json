@@ -1,0 +1,336 @@
+{
+  "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+  "custodian_version_dates": {
+    "max": "2026-06-29T00:00:00Z",
+    "min": "2026-06-29T00:00:00Z"
+  },
+  "feature_count": 68036,
+  "filter": null,
+  "filter_field": null,
+  "id": "plm25_generalised",
+  "licence": "CC BY 4.0",
+  "number_matched": 68036,
+  "raw_file": "data/spatial/raw/plm25_generalised.json",
+  "raw_hash_basis": "canonical JSON of merged features (sort_keys, compact); per-page raw hashes in requests[]",
+  "raw_sha256": "8c509a15bdcb946463e17a53b6c78400188ae45ea16c2948f4b035c201f988f1",
+  "requests": [
+    {
+      "bytes": 4737837,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "d71676dae99a03e5eff6b54ee311bb933561bd0b9c0be6f521d88fab022543fd",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=0"
+    },
+    {
+      "bytes": 6178731,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "b614a8f5ab71780af3c7b694b01f0bc1319ad215a03ece3af08af1c73d558cb6",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=2000"
+    },
+    {
+      "bytes": 6327999,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "cf26051e158d017688551d8188d53f70419f41bc3a96df44d3bae8b115c3e533",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=4000"
+    },
+    {
+      "bytes": 5394158,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "23b59d7bb6300bd41325a2e5b8b4e975d881f118335f539f57534c28b51cc9cb",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=6000"
+    },
+    {
+      "bytes": 3347293,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "abd215fe433b5ff43f9ed18b65275235d0f503b99ca47de379ac9771192b5bf1",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=8000"
+    },
+    {
+      "bytes": 3820280,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "c119dea8624671b0537a30545e408dda3489b9927e8d7ea4ed7c063cf5a85d61",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=10000"
+    },
+    {
+      "bytes": 6346389,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "f549f0825994a3e4787d50f976cf04529347b5da08120040d1c73bf26f17e592",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=12000"
+    },
+    {
+      "bytes": 4354780,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "fd05cac27822c9701c25b0741687cb002baa67edd56350dc314a67368b6f9f27",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=14000"
+    },
+    {
+      "bytes": 5018304,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "cf0fd00b82d50ffe17dc05ce4c6d63f0d8ee1eae5590d4b6ccf355ed14bbc44e",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=16000"
+    },
+    {
+      "bytes": 5761428,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "1bfa874225df78201faf9e5798ae11bc684f1ce2e815e0748012a93790e173b0",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=18000"
+    },
+    {
+      "bytes": 5245825,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "7eebe5fc974383dffbc0e5bbf0b4400f5446fd8e9d18b9f82516785b4b71b645",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=20000"
+    },
+    {
+      "bytes": 4717254,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "7ff0acc539a2242ec434f913edc9ac666b0f7aec367fe94e4e4a04c9cb6e68bb",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=22000"
+    },
+    {
+      "bytes": 5894759,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "5e9dd3d2c7935a3ddc08cba062480ed5022154023dd57b2affb7eb7d5e99de59",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=24000"
+    },
+    {
+      "bytes": 8123558,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "3b1c21f36edd5011895db157a68a5f22b980520640e44b7769e51f20f39cc74b",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=26000"
+    },
+    {
+      "bytes": 6361465,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "d768e3d5706c408557b7d8c0d36146cb431a6a8feefebb956c939579626b5e9f",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=28000"
+    },
+    {
+      "bytes": 6841253,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "18a8f5d6adb8783830bd04dcd9b044604c47fe33a819b3b169fbfc6c83e8f93d",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=30000"
+    },
+    {
+      "bytes": 4667047,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "97f65e1271ff7ca3852375327e93e74b1ce64c1ee78c503c40f4f64d0a16b6be",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=32000"
+    },
+    {
+      "bytes": 4568680,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "522c1f52416ca97b774f6287ea1c40d14b7d0c349513c02c132c18ca3156682d",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=34000"
+    },
+    {
+      "bytes": 6242141,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "4c439f509bb74e21d5c2f6b6b5de75a129f5866f88540da18843c15b986cd93d",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=36000"
+    },
+    {
+      "bytes": 4118992,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "2dfd06545e0e4301020d1c304e49f7a3dfb402a7787d66f6aef0f05928ebea07",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=38000"
+    },
+    {
+      "bytes": 7812056,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "e9d1a1772b5166b8e87ccca9011697af360087ad527ba36e555a0cba1880eae5",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=40000"
+    },
+    {
+      "bytes": 6002931,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "3aba93eee762ca2010519cc309758bb5e850260eda7d9f8a286ce03e275a32a8",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=42000"
+    },
+    {
+      "bytes": 4754932,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "6b4e85cc393cdf9871304521118d3e397d0a7f9e288984ecbcc912a8ba8836f3",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=44000"
+    },
+    {
+      "bytes": 2775365,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "4d3e5f12c5e9e901489bd2ec8237b4b55432f79ece1b49b13eceeda1a06f29bc",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=46000"
+    },
+    {
+      "bytes": 5070723,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "c0221875f473989867117af61749c99e5f81622118c9760799fe9b57f21fb287",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=48000"
+    },
+    {
+      "bytes": 5149071,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "826fec22f6207418fa2a7f17532606b1a97bdea8ca2391060986dbec0d08a085",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=50000"
+    },
+    {
+      "bytes": 5640877,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "6fa83b0dd3cae6b9ed9240dcbc769efd3b77dff755799e54fcb617a8bd1f991e",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=52000"
+    },
+    {
+      "bytes": 7242587,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "25cef19b9f454e2484d3821b4a6174b3d292d7b4eb98b34121d692288ec18f90",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=54000"
+    },
+    {
+      "bytes": 5469951,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "26e905043b2f6c0b83f8dc4760b043f70abbb44895705303f80cbbacaef870fc",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=56000"
+    },
+    {
+      "bytes": 8670207,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "46cadebdbf104ae2f2118ae44ce5ce932663875a3be844f3c06cc17171f1c280",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=58000"
+    },
+    {
+      "bytes": 5295335,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "f518b50e04ab9ab878a59a129b897222fc6896592dd01ec7bfdaf33af0bac674",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=60000"
+    },
+    {
+      "bytes": 6890315,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "85a42ebf8d2b25d261404efbca3706b00e648be68ec0840c5c2ef8817f06abb2",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=62000"
+    },
+    {
+      "bytes": 6520327,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "ea58a0079ddfed112ddab2939c2bf430cf6d16b214d0ccd5dc979d6fcef3f182",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=64000"
+    },
+    {
+      "bytes": 3101206,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 2000,
+      "last_modified": null,
+      "sha256": "5fe7d940c99264a69bd6b7fce509d49a297151eb9a38c4364093392a3bd014b2",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=66000"
+    },
+    {
+      "bytes": 101416,
+      "content_type": "application/json;charset=UTF-8",
+      "features": 36,
+      "last_modified": null,
+      "sha256": "32b3ccf614968e6d1c02d8a7af417aa31f131a7a1eaec2533bb68323aa3111cb",
+      "status": 200,
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aplmgen&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&count=2000&startIndex=68000"
+    }
+  ],
+  "retrieved_at": "2026-09-30T06:22:56+00:00",
+  "sort_key": null,
+  "tool": "substriva-spatial-fetch/1.0.0"
+}

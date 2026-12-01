@@ -1,0 +1,6 @@
+{
+  "schema": "substriva.sites.v1",
+  "exported_at": null,
+  "source": "PARTNERS_DB public views (current_site_geometries, public_events) via tools/export_sites.py. Empty until the first site is published by a person.",
+  "sites": []
+}

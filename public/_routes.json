@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/assets/*",
+    "/earth/*",
+    "/favicon.ico",
+    "/robots.txt",
+    "/manifest.webmanifest"
+  ]
+}

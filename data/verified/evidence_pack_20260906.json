@@ -1,0 +1,160 @@
+{
+  "pack_version": "0.3-provenance-reset",
+  "generated_at": "2026-09-06T12:00:00Z",
+  "retrieved_by": "MODEL",
+  "hashing_doctrine": {
+    "why_two_tiers": "A hash is only provenance if somebody else can reproduce it. This retrieval produced extracted page text, not the raw HTTP response bytes, so a byte hash computed here would be unreproducible by anyone running curl. Rather than write an unverifiable hash and call it provenance, the pack records what it actually has and marks what it does not.",
+    "excerpt_sha256": "sha256 of the exact supporting_excerpt string stored below. Reproducible by anyone holding this file. Proves the excerpt has not been edited since retrieval. It does NOT prove the page said this.",
+    "content_hash": "null in this pack. Only tools/ingest_sources.py, running an HTTP fetch on a machine with direct network access, may fill it.",
+    "hash_status": "PENDING_BYTE_FETCH for every entry. The validator refuses to publish any record whose source is not VERIFIED_BYTES, so nothing in this pack can reach the public surface until a real byte fetch happens."
+  },
+  "entries": [
+    {
+      "ref": "v-0001",
+      "manager_id": "vic-boroondara",
+      "manager_name": "City of Boroondara",
+      "subject": "weed_management",
+      "requested_url": "https://www.boroondara.vic.gov.au/waste-environment/pests-and-weeds/our-weed-management-program",
+      "canonical_url": "https://www.boroondara.vic.gov.au/services/environment-sustainability-and-climate-action/pests-and-weeds/weed-management",
+      "url_note": "The URL carried in the reconstructed dataset redirects. The canonical URL differs and is recorded above. Citing the stale path would break the moment the redirect is removed.",
+      "fetch_outcome": {
+        "status": "OK",
+        "method": "assistant_web_fetch",
+        "retrieved_at": "2026-09-06T11:47:00Z",
+        "mime_type": "text/html; charset=UTF-8",
+        "final_url_differs_from_requested": true
+      },
+      "title": "Weed management",
+      "publisher": "City of Boroondara",
+      "source_type": "council_publication",
+      "publication_date": "2022-08-03",
+      "last_modified_date": "2026-08-27",
+      "date_note": "Both dates come from the page's own Open Graph metadata (article:published_time, article:modified_time). The reconstructed dataset recorded publication_date as null for this source; the date was available and was not captured.",
+      "content_hash": null,
+      "hash_status": "PENDING_BYTE_FETCH",
+      "proposed_claims": [
+        {
+          "claim_type": "treatment_program_published",
+          "documented_practice": "Boroondara publishes an annual targeted weed management program for its parks, naming the reserves included, the date window, and the hours of application.",
+          "scope": "Parks and reserves named on the page. 23 locations listed for 2026.",
+          "method": "Herbicide spot treatment, with glyphosate named as the main product; mechanical methods including steaming and hand weeding used in specified area types.",
+          "timing_or_cycle": "Monday 13 July to Friday 21 August 2026, weekdays 5:30 am to 3 pm, with exceptions for site conditions and weather.",
+          "alternative_or_opt_out": "The page names no resident opt-out register. It describes signage near spray sites and a letterbox drop to properties immediately adjacent to sportsgrounds and large reserves.",
+          "supporting_excerpt": "We'll be completing weed management between Monday 13 July and Friday 21 August 2026. We complete weed spraying weekdays between 5:30 am and 3 pm, with some exceptions based on site conditions and weather.",
+          "what_this_establishes": [
+            "The council published a dated program window for 2026",
+            "The council published a named list of 23 park locations included in that program",
+            "The council published the hours during which spraying occurs",
+            "Glyphosate is named by the council as the main product used"
+          ],
+          "what_this_does_not_establish": [
+            "That treatment occurred at any named park on any particular day",
+            "That the published window was followed",
+            "What volume or concentration was applied anywhere",
+            "That any other council land was or was not treated",
+            "Anything about residue, ecological effect or health effect"
+          ],
+          "reviewer_guidance": "The named-park list is the trap. It is a list of intended locations inside a program document, not a record of treatment. A map pin on Balwyn Park sourced from this page would be exactly the smuggling the directive prohibits. Render as an LGA-level field.",
+          "excerpt_sha256": "sha256:22e732c1d20a5b4a569def56cd6484d7d9dd6ba0d78742e9f7a7a89621239652"
+        },
+        {
+          "claim_type": "method_statement_published",
+          "documented_practice": "Boroondara publishes which weed control method it applies to which class of asset, and states that herbicide is not used in specified area types.",
+          "scope": "Asset classes across the municipality, not named sites.",
+          "method": "Herbicide in garden beds, pathways, around trees and signposts, along fences, bluestone kerbs, channels and laneways, biodiversity zones, parks, sportsgrounds and the Freeway Golf Course. Mechanical methods including steaming and hand weeding at playgrounds, childcare centres, wetlands and sensitive biodiversity zones.",
+          "timing_or_cycle": null,
+          "alternative_or_opt_out": null,
+          "supporting_excerpt": "We use mechanical methods (like steaming or hand weeding) in areas such as: playgrounds, childcare centres, wetlands, sensitive biodiversity zones, other areas where herbicide use is not recommended.",
+          "what_this_establishes": [
+            "The council has published a method-to-asset-class mapping",
+            "The council states herbicide is not recommended in certain area types and names them"
+          ],
+          "what_this_does_not_establish": [
+            "That the mapping is followed at any particular location",
+            "That any specific playground or childcare centre was treated mechanically rather than chemically",
+            "Contractor compliance"
+          ],
+          "reviewer_guidance": "This is the strongest and safest claim in the pack. It is a published statement of policy about asset classes, with no site or date attached, so there is nothing to misread as a treatment log.",
+          "excerpt_sha256": "sha256:4e6e92c5c4e0b49023034dc80390bb95f84993b625b6668e278e3acf8951a989"
+        },
+        {
+          "claim_type": "treatment_program_published",
+          "documented_practice": "Boroondara published that a no-glyphosate trial along Gardiners Creek ran from December 2022 to April 2025 and has ended, and that it will continue an approach reducing herbicide use where possible.",
+          "scope": "Gardiners Creek corridor.",
+          "method": "Alternatives to glyphosate, not specified on this page.",
+          "timing_or_cycle": "December 2022 to April 2025. Concluded.",
+          "alternative_or_opt_out": null,
+          "supporting_excerpt": "The trial ran from December 2022 to April 2025 and tested alternative ways to manage weeds without glyphosate.",
+          "what_this_establishes": [
+            "A dated trial existed and has concluded",
+            "The council links to a separate news article about the trial ending"
+          ],
+          "what_this_does_not_establish": [
+            "The outcome of the trial",
+            "What is currently applied along Gardiners Creek",
+            "Whether the trial changed practice"
+          ],
+          "reviewer_guidance": "HOLD unless the linked news article is retrieved as its own source. Publishing a concluded trial without its outcome invites the reader to supply their own ending. Past tense is mandatory if it is published at all.",
+          "excerpt_sha256": "sha256:aed608cb66922c6335af777975f176c3793ea7b6821b4a4ec8e482468104ae66"
+        }
+      ]
+    },
+    {
+      "ref": "v-0002",
+      "manager_id": "vic-glen-eira",
+      "manager_name": "Glen Eira City Council",
+      "subject": "mulch_and_green_waste",
+      "requested_url": "https://www.gleneira.vic.gov.au/services/environmental-sustainability/garden-sustainably-and-grow-food/free-mulch",
+      "canonical_url": "https://www.gleneira.vic.gov.au/services/environmental-sustainability/garden-sustainably-and-grow-food/free-mulch",
+      "url_note": null,
+      "fetch_outcome": {
+        "status": "OK",
+        "method": "assistant_web_fetch",
+        "retrieved_at": "2026-09-06T11:44:00Z",
+        "mime_type": "text/html; charset=utf-8",
+        "final_url_differs_from_requested": false
+      },
+      "title": "Free mulch",
+      "publisher": "Glen Eira City Council",
+      "source_type": "council_publication",
+      "publication_date": null,
+      "last_modified_date": null,
+      "date_note": "The page carries no publication or modified date in its metadata. This classifies as freshness 'undated' and belongs on the transparency checklist as a suggestion to the council.",
+      "content_hash": null,
+      "hash_status": "PENDING_BYTE_FETCH",
+      "proposed_claims": [
+        {
+          "claim_type": "restoration_activity_published",
+          "documented_practice": "Glen Eira publishes a free mulch collection facility at Glen Huntly Park, open seven days a week, offering untreated material usually from shredded tree prunings, with no guarantee of continuous supply.",
+          "scope": "One named facility: Glen Huntly Park car park off Neerim Road, Caulfield East.",
+          "method": "Self-serve collection. Council states the material is untreated and usually shredded tree prunings, sometimes from other sources.",
+          "timing_or_cycle": "Open seven days a week. Volume varies and supply is not guaranteed.",
+          "alternative_or_opt_out": null,
+          "supporting_excerpt": "Our free mulch facility is open seven days a week. It offers untreated material, usually from shredded tree prunings and sometimes from other sources. As the volume varies, we can't guarantee continuous supply.",
+          "what_this_establishes": [
+            "A council-operated free mulch collection point exists at a named location",
+            "The council describes the material as untreated",
+            "The council states supply is not guaranteed",
+            "The council publishes handling precautions for people collecting it"
+          ],
+          "what_this_does_not_establish": [
+            "That material is available on any given day",
+            "The species composition or origin of any particular load",
+            "Suitability for any particular restoration site",
+            "That the facility is open to commercial operators rather than residents"
+          ],
+          "reviewer_guidance": "This is the first genuinely confirmed woodchip supply record. It is PICKUP_FREE, not delivery, and the council's own 'can't guarantee continuous supply' line must survive into the exchange listing. Do not restate the council's handling advice as Substriva's own safety guidance.",
+          "excerpt_sha256": "sha256:11c15aa57b448e131f4b12a4c9eee1cd1fcbb414e81b2194d3911a8feca28ac1"
+        }
+      ]
+    }
+  ],
+  "quarantine_summary": {
+    "sources_withdrawn": 55,
+    "candidates_withdrawn": 55,
+    "change_events_withdrawn": 2,
+    "woodchip_offers_withdrawn": 9,
+    "ledger": "data/quarantine/QUARANTINE_LEDGER.json"
+  },
+  "honest_position": "Two councils verified against a live retrieval, versus fifty-five reconstructed. That ratio is the point of the reset. Scaling this is a tool run, not a model task: tools/ingest_sources.py already does robots checks, real fetching and real byte hashing, and running it against the quarantined URL list will rebuild the corpus with provenance that holds."
+}

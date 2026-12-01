@@ -1,0 +1,3 @@
+public/atlas/levels/*.geojson text eol=lf
+public/atlas/levels/manifest.json text eol=lf
+public/atlas/tiles/manifest.json text eol=lf

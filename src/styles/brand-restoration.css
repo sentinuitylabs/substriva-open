@@ -1,0 +1,310 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/*
+  SUBSTRIVA — final identity restoration, 29 Sep 2026.
+
+  This file is intentionally additive. It does NOT redefine evidence-state
+  tokens in tokens.css and it does NOT replace national.css.
+  Brand colours and evidence colours remain separate.
+*/
+
+:root {
+  --obsidian: #08090A;
+  --panel: #14171C;
+  --panel-raised: #1F242D;
+  --hairline: #2D333D;
+  --hairline-bright: #454D5A;
+
+  --ink: #F4F6F9;
+  --ink-muted: #AAB0BA;
+  --ink-faint: #858A94;
+
+  --brand-violet: #9945FF;
+  --brand-violet-text: #A866FF;
+  --brand-violet-soft: rgba(153, 69, 255, .10);
+  --brand-electrum: #D6B45A;
+  --brand-cyan: #37D5F4;
+}
+
+/* The brand returns without turning every route into a studio-demo surface. */
+body {
+  background: var(--obsidian);
+  color: var(--ink);
+}
+
+/* ---------- compact identity masthead ---------- */
+
+.masthead {
+  z-index: 900;
+  padding: .52rem 0 .42rem;
+  background: rgba(8, 9, 10, .97);
+  border-bottom: 1px solid var(--hairline);
+}
+
+@media (min-width: 52rem) {
+  .masthead {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
+
+.masthead-inner {
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: .85rem;
+}
+
+.wordmark.wordmark-logo {
+  display: inline-flex;
+  align-items: center;
+  min-width: max-content;
+  text-decoration: none;
+}
+
+.substriva-header-lockup {
+  display: block;
+  width: auto;
+  height: 2rem;
+}
+
+.masthead nav {
+  gap: clamp(.55rem, 1.7vw, 1.2rem);
+  margin-left: auto;
+}
+
+.masthead nav a {
+  position: relative;
+  padding: .38rem 0;
+  font-size: .77rem;
+  letter-spacing: .035em;
+}
+
+.masthead nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: .05rem;
+  height: 1px;
+  background: var(--brand-violet);
+  transition: right .18s ease;
+}
+
+.masthead nav a:hover::after,
+.masthead nav a[aria-current='page']::after {
+  right: 0;
+}
+
+.masthead-search {
+  margin-left: .25rem;
+  min-width: max-content;
+}
+
+/* Mobile keeps every destination visible, but the header no longer becomes
+   a tall permanent obstruction. It scrolls away naturally below 52rem. */
+@media (max-width: 52rem) {
+  .masthead {
+    position: relative;
+    padding: .42rem 0 .3rem;
+  }
+
+  .masthead-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .28rem .8rem;
+    align-items: center;
+  }
+
+  .substriva-header-lockup {
+    height: 1.75rem;
+  }
+
+  .masthead-search {
+    display: block;
+    margin-left: 0;
+    font-size: .7rem;
+  }
+
+  .masthead nav {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-left: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    padding: 0 0 .12rem;
+    gap: 1rem;
+  }
+
+  .masthead nav a {
+    flex: 0 0 auto;
+    padding: .22rem 0 .32rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .substriva-header-lockup {
+    height: 1.55rem;
+  }
+}
+
+/* ---------- Australia-first hero ---------- */
+
+/* One quiet identity signal only. No gold/cyan wash, no lattice fog. */
+.af-hero {
+  background:
+    radial-gradient(circle at 76% 24%, rgba(153, 69, 255, .045), transparent 35%),
+    var(--obsidian);
+}
+
+.af-eyebrow {
+  color: var(--document);
+}
+
+/* ---------- national map ---------- */
+
+/* The fixed workbench identity is violet. Active user selection stays in the
+   existing informational/interaction colour so "selected" != "preferred". */
+.na {
+  --na-violet: var(--brand-violet);
+  --na-violet-soft: rgba(153, 69, 255, .10);
+}
+
+.na-state {
+  fill: #15181D;
+  stroke: #606A78;
+}
+
+.na-state.is-hover,
+.na-state:hover {
+  fill: #1F242D;
+  stroke: #8993A3;
+}
+
+.na-state.is-selected {
+  fill: rgba(79, 179, 200, .09);
+  stroke: var(--document);
+  stroke-width: 2.2;
+}
+
+.na-state[data-maturity='first_workbench'] {
+  stroke: var(--brand-violet);
+  stroke-width: 1.8;
+}
+
+.na-state[data-maturity='first_workbench'].is-selected {
+  stroke: var(--document);
+  stroke-width: 2.2;
+}
+
+.na-leader {
+  stroke: #6B7583;
+}
+
+.na-code {
+  fill: #D8DDE5;
+}
+
+.na-label.is-selected .na-code {
+  fill: var(--ink);
+}
+
+.na-chip-text {
+  fill: var(--brand-violet-text);
+}
+
+.na-pick-code {
+  color: var(--ink-muted);
+}
+
+.na-pick.is-selected {
+  background: rgba(79, 179, 200, .07);
+  box-shadow: inset 3px 0 0 var(--document), 0 0 0 1px var(--hairline);
+}
+
+.na-pick.is-selected .na-pick-code {
+  color: var(--document);
+}
+
+.na-dot-first_workbench {
+  background: var(--brand-violet);
+  box-shadow: 0 0 0 3px rgba(153, 69, 255, .16);
+}
+
+.na-kicker {
+  color: var(--ink-muted);
+}
+
+/* ---------- footer identity ---------- */
+
+.foot {
+  padding: 2.6rem 0;
+  background: #070809;
+  border-top: 1px solid var(--hairline);
+}
+
+.foot-identity {
+  margin: 0 0 1.5rem;
+  padding: 0 0 1.3rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.foot-brand-logo {
+  display: block;
+  width: min(17rem, 72vw);
+  height: auto;
+}
+
+.foot-tagline {
+  margin: .45rem 0 0;
+  color: var(--ink);
+  font-size: .92rem;
+}
+
+.foot-parent {
+  margin: .3rem 0 0;
+  color: var(--ink-faint);
+  font-size: .8rem;
+}
+
+.foot-sibling {
+  margin: .28rem 0 0;
+  color: var(--ink-faint);
+  font-size: .8rem;
+}
+
+/* No evidence state is recoloured here. No primary action is painted gold. */
+
+@media (forced-colors: active) {
+  .masthead,
+  .foot,
+  .na-panel,
+  .na-pick {
+    border-color: CanvasText;
+  }
+
+  .na-state,
+  .na-state[data-maturity='first_workbench'],
+  .na-state.is-selected {
+    stroke: CanvasText;
+  }
+}
+
+/* ---------- research surface continuity (11 Oct 2026) ----------
+   The research section still carried the pre-restoration green-teal panel tint and teal kickers. Bring it
+   onto the brand surfaces (obsidian / graphite) and the violet accent. Evidence-state colours are untouched. */
+.research-origin{background:linear-gradient(180deg,var(--brand-violet-soft),transparent 70%)}
+.research-observatory{background:rgba(20,23,28,.55)}
+.research-card,.hypothesis-panel,.founder-field-card{background:rgba(20,23,28,.86)}
+.hypothesis-node,.hypothesis-core{background:rgba(8,9,10,.55)}
+.research-kicker,.founder-field-card figcaption span{color:var(--brand-violet-text)}
+.research-card-primary{border-top-color:var(--brand-violet)}
+.research-thesis{border-left-color:var(--brand-violet)}
+.evidence-year{color:var(--brand-electrum)}
+.evidence-timeline-node:before{border-color:var(--brand-electrum);background:var(--obsidian)}

@@ -1,0 +1,185 @@
+{
+  "archives": [
+    {
+      "adaptive_tiles": [],
+      "bounds": [
+        145.210626,
+        -37.845132,
+        145.308895,
+        -37.762305
+      ],
+      "bytes": 49995,
+      "file": "/atlas/tiles/maroondah_public_land.pmtiles",
+      "largest_tile": "12/3700/2513",
+      "largest_tile_bytes": 5182,
+      "layer": "public_land",
+      "max_tile_bytes_budget": 256000,
+      "maxzoom": 14,
+      "minzoom": 8,
+      "name": "maroondah_public_land",
+      "per_zoom": [
+        {
+          "simplify_tolerance_m": 38.22,
+          "tiles": 1,
+          "zoom": 8
+        },
+        {
+          "simplify_tolerance_m": 19.11,
+          "tiles": 1,
+          "zoom": 9
+        },
+        {
+          "simplify_tolerance_m": 9.55,
+          "tiles": 1,
+          "zoom": 10
+        },
+        {
+          "simplify_tolerance_m": 4.78,
+          "tiles": 1,
+          "zoom": 11
+        },
+        {
+          "simplify_tolerance_m": 2.39,
+          "tiles": 4,
+          "zoom": 12
+        },
+        {
+          "simplify_tolerance_m": 1.19,
+          "tiles": 8,
+          "zoom": 13
+        },
+        {
+          "simplify_tolerance_m": 0.6,
+          "tiles": 24,
+          "zoom": 14
+        }
+      ],
+      "sha256": "1269e3f1ec8173dce51fba698e3fd1b73ea7c9ed4b61bbd15713dd0cc2ee9c0b",
+      "source_feature_count": 102,
+      "sources": [
+        {
+          "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25), used under CC BY 4.0. The State of Victoria does not endorse Substriva or verify its conclusions.",
+          "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+          "custodian_version": "2026-09-29T00:00:00Z",
+          "id": "plm25",
+          "input_sha256": "5ab39c27ddae8f217d479668bd0b69a331ac1ca59bc49938d81bcb163a24a894",
+          "legal_status": "PUBLIC_LAND_MANAGEMENT_1_25000",
+          "legal_status_note": "Geometry is authoritative at 1:25,000 source scale; no metre-level positional accuracy is stated. The land-manager ATTRIBUTE carries a custodian caveat and is not authoritative.",
+          "licence": "CC BY 4.0",
+          "name": "Public Land Management (PLM25)",
+          "retrieved_at": "2026-09-30T02:37:00+00:00",
+          "role": "Vector tiles: maroondah_public_land",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2026-12-29T02:37:00+00:00",
+          "type_name": "open-data-platform:plm25"
+        }
+      ],
+      "tile_count": 40,
+      "toolchain": {
+        "geos": "3.13.1",
+        "mapbox_vector_tile": "2.2.0",
+        "pmtiles": "3.8.1",
+        "python": "3.11.15",
+        "shapely": "2.1.2"
+      }
+    },
+    {
+      "adaptive_tiles": [
+        {
+          "simplify_tolerance_m": 611.5,
+          "tile": "5/28/19"
+        },
+        {
+          "simplify_tolerance_m": 305.75,
+          "tile": "6/57/39"
+        },
+        {
+          "simplify_tolerance_m": 305.75,
+          "tile": "7/115/78"
+        }
+      ],
+      "bounds": [
+        140.962128,
+        -39.186119,
+        150.034311,
+        -33.981271
+      ],
+      "bytes": 13737111,
+      "file": "/atlas/tiles/victoria_public_land.pmtiles",
+      "largest_tile": "8/230/156",
+      "largest_tile_bytes": 233400,
+      "layer": "public_land",
+      "max_tile_bytes_budget": 256000,
+      "maxzoom": 11,
+      "minzoom": 5,
+      "name": "victoria_public_land",
+      "per_zoom": [
+        {
+          "simplify_tolerance_m": 305.75,
+          "tiles": 2,
+          "zoom": 5
+        },
+        {
+          "simplify_tolerance_m": 152.87,
+          "tiles": 4,
+          "zoom": 6
+        },
+        {
+          "simplify_tolerance_m": 76.44,
+          "tiles": 11,
+          "zoom": 7
+        },
+        {
+          "simplify_tolerance_m": 38.22,
+          "tiles": 29,
+          "zoom": 8
+        },
+        {
+          "simplify_tolerance_m": 19.11,
+          "tiles": 88,
+          "zoom": 9
+        },
+        {
+          "simplify_tolerance_m": 9.55,
+          "tiles": 301,
+          "zoom": 10
+        },
+        {
+          "simplify_tolerance_m": 4.78,
+          "tiles": 1075,
+          "zoom": 11
+        }
+      ],
+      "sha256": "9f1ba1bf39201e2ab3cbdf6f05b7df8e961f1fda52a31f30c219c5b45125b8f1",
+      "source_feature_count": 68034,
+      "sources": [
+        {
+          "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25) Generalised, used under CC BY 4.0.",
+          "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+          "custodian_version": "2026-06-29T00:00:00Z",
+          "id": "plm25_generalised",
+          "input_sha256": "8c509a15bdcb946463e17a53b6c78400188ae45ea16c2948f4b035c201f988f1",
+          "legal_status": "PUBLIC_LAND_MANAGEMENT_GENERALISED_1_100000",
+          "legal_status_note": "Custodian-generalised for 1:100,000 use, dissolved by management category. Correct for statewide zoom; never used for site- or parcel-level statements.",
+          "licence": "CC BY 4.0",
+          "name": "Public Land Management (PLM25) Generalised",
+          "retrieved_at": "2026-09-30T06:22:56+00:00",
+          "role": "Vector tiles: victoria_public_land",
+          "service": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+          "stale_after": "2027-01-28T06:22:56+00:00",
+          "type_name": "open-data-platform:plmgen"
+        }
+      ],
+      "tile_count": 1510,
+      "toolchain": {
+        "geos": "3.13.1",
+        "mapbox_vector_tile": "2.2.0",
+        "pmtiles": "3.8.1",
+        "python": "3.11.9",
+        "shapely": "2.1.2"
+      }
+    }
+  ],
+  "manifest": "substriva-atlas-tiles",
+  "version": 1
+}

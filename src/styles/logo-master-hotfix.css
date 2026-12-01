@@ -1,0 +1,30 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/*
+  SUBSTRIVA — canonical master-logo header hotfix.
+  Uses the full signed 1800x802 master without cropping or derivative geometry.
+*/
+.substriva-header-master-logo {
+  display: block;
+  width: clamp(9rem, 13vw, 11.5rem);
+  height: auto;
+  max-height: 4rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+@media (max-width: 52rem) {
+  .substriva-header-master-logo {
+    width: 9rem;
+    max-height: 3.6rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .substriva-header-master-logo {
+    width: 8.2rem;
+  }
+}

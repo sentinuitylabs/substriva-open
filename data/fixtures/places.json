@@ -1,0 +1,94 @@
+[
+  {
+    "id": "plc-fixture-001",
+    "canonical_name": "Sample Reserve North",
+    "slug": "sample-reserve-north",
+    "centroid": [-37.8501, 145.0702],
+    "public_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [145.0650, -37.8470],
+          [145.0755, -37.8470],
+          [145.0755, -37.8535],
+          [145.0650, -37.8535],
+          [145.0650, -37.8470]
+        ]
+      ]
+    },
+    "lga": "Example City Council",
+    "catchment": "Sample Creek",
+    "primary_manager_id": "mgr-fixture-lga-a",
+    "secondary_manager_ids": ["mgr-fixture-water"],
+    "coverage_status": "PILOT_VERIFIED"
+  },
+  {
+    "id": "plc-fixture-002",
+    "canonical_name": "Sample Creek Segment 2",
+    "slug": "sample-creek-segment-2",
+    "centroid": [-37.8560, 145.0850],
+    "public_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [145.0800, -37.8530],
+          [145.0905, -37.8530],
+          [145.0905, -37.8595],
+          [145.0800, -37.8595],
+          [145.0800, -37.8530]
+        ]
+      ]
+    },
+    "lga": "Example City Council",
+    "catchment": "Sample Creek",
+    "primary_manager_id": "mgr-fixture-water",
+    "secondary_manager_ids": ["mgr-fixture-lga-a"],
+    "coverage_status": "PILOT_PARTIAL"
+  },
+  {
+    "id": "plc-fixture-003",
+    "canonical_name": "Sample Reserve East",
+    "slug": "sample-reserve-east",
+    "centroid": [-37.8460, 145.0980],
+    "public_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [145.0930, -37.8430],
+          [145.1030, -37.8430],
+          [145.1030, -37.8492],
+          [145.0930, -37.8492],
+          [145.0930, -37.8430]
+        ]
+      ]
+    },
+    "lga": "Second Example City Council",
+    "catchment": "Sample Creek",
+    "primary_manager_id": "mgr-fixture-lga-b",
+    "secondary_manager_ids": [],
+    "coverage_status": "PILOT_VERIFIED"
+  },
+  {
+    "id": "plc-fixture-004",
+    "canonical_name": "Sample Parkland South",
+    "slug": "sample-parkland-south",
+    "centroid": [-37.8630, 145.0620],
+    "public_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [145.0570, -37.8600],
+          [145.0672, -37.8600],
+          [145.0672, -37.8664],
+          [145.0570, -37.8664],
+          [145.0570, -37.8600]
+        ]
+      ]
+    },
+    "lga": "Example City Council",
+    "catchment": "Sample Creek",
+    "primary_manager_id": "mgr-fixture-lga-a",
+    "secondary_manager_ids": [],
+    "coverage_status": "NOT_YET_COVERED"
+  }
+]

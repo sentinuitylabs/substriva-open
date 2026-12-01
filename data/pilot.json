@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-09-06T00:00:00Z",
+  "pilot": {
+    "name": "Gardiners Creek corridor",
+    "description": "A bounded segment of the Gardiners Creek corridor in Melbourne's inner east. Nothing has been ingested yet.",
+    "bounds": [
+      [
+        -37.872,
+        145.04
+      ],
+      [
+        -37.828,
+        145.12
+      ]
+    ]
+  },
+  "description": "A bounded place-layer pilot in the Gardiners Creek corridor in Melbourne's inner east. No place-level records are published yet while source material is being re-verified."
+}

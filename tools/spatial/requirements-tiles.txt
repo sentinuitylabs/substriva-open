@@ -1,0 +1,5 @@
+# Pinned so statewide tile archives are byte-reproducible across machines (GEOS affects clipping).
+shapely==2.1.2
+mapbox-vector-tile==2.2.0
+pmtiles==3.8.1
+protobuf==6.33.6

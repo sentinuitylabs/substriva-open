@@ -1,0 +1,58 @@
+{
+  "schema": "substriva.sites.v1",
+  "exported_at": "2026-09-23T00:00:00.000Z",
+  "source": "TEST FIXTURE ONLY. Fictional site, fictional organisation, fictional coordinates offshore. Never shipped as data; never rendered on the live site.",
+  "sites": [
+    {
+      "site_id": "site_qa_bed",
+      "slug": "qa-fixture-reserve-bed-1",
+      "name": "QA Fixture Reserve — bed 1",
+      "site_kind": "LANDSCAPE_BED",
+      "parent_site_id": null,
+      "manager_display": "QA Fixture Council",
+      "lga_context": null,
+      "geometry": {
+        "geometry_id": "geom_qa_1",
+        "supersedes_geometry_id": null,
+        "geometry_class": "MANAGED_ASSET",
+        "provenance_class": "LAND_MANAGER_SUPPLIED",
+        "geometry": { "type": "Polygon", "coordinates": [[[150.5000000, -40.5000000], [150.5001500, -40.5000000], [150.5001500, -40.5001000], [150.5000000, -40.5001000], [150.5000000, -40.5000000]]] },
+        "bbox": [150.5, -40.5001, 150.50015, -40.5],
+        "area_m2": 141.5,
+        "perimeter_m": 47.6,
+        "source_scale": null,
+        "positional_accuracy_m": 2,
+        "source_id": "qa-gis-1",
+        "source_version_date": "2026-09-01",
+        "published_at": "2026-09-23T00:00:00.000Z",
+        "publisher_kind": "ORGANISATION_PUBLISHER",
+        "publisher_organisation_name": "QA Fixture Council"
+      },
+      "events": [
+        {
+          "event_id": "evt_qa_1",
+          "site_id": "site_qa_bed",
+          "supersedes_event_id": null,
+          "event_type": "MULCH_REPLACEMENT",
+          "summary": "Work order records mulch replacement across bed 1 <fixture>.",
+          "occurred_from": "2026-09-20",
+          "occurred_to": null,
+          "date_precision": "DAY",
+          "evidence_class": "DOCUMENT",
+          "provenance_class": "LAND_MANAGER_SUPPLIED",
+          "known": ["The work order records mulch replacement on this date."],
+          "unknown": ["The mulch source and depth are not stated."],
+          "quantity": { "value": 11.4, "unit": "m3" },
+          "published_at": "2026-09-23T00:00:00.000Z",
+          "publisher_kind": "ORGANISATION_PUBLISHER",
+          "publisher_organisation_name": "QA Fixture Council",
+          "sources": [
+            { "source_id": "qa-wo-1", "role": "PRIMARY", "source_title": "QA work order 1", "source_url": "https://example.invalid/wo/1",
+              "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000", "originating_source_id": "qa-wo-1",
+              "source_published_at": null, "retrieved_at": "2026-09-22T00:00:00.000Z" }
+          ]
+        }
+      ]
+    }
+  ]
+}

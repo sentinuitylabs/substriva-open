@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Substriva">
+  <circle cx="32" cy="15" r="8" fill="#08090A" stroke="#D6B45A" stroke-width="2.5"/>
+  <circle cx="32" cy="15" r="3.2" fill="#9945FF"/>
+  <path d="M32 23v9M17 43h30M17 43 27 33M47 43 37 33M27 33 32 29 37 33"
+        fill="none" stroke="#9945FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 33 32 29 37 33" fill="none" stroke="#37D5F4" stroke-width="1.35" opacity=".85"/>
+  <circle cx="17" cy="43" r="3" fill="#08090A" stroke="#9945FF" stroke-width="1.5"/>
+  <circle cx="47" cy="43" r="3" fill="#08090A" stroke="#9945FF" stroke-width="1.5"/>
+</svg>

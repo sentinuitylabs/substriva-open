@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "check-web-001",
+    "manager_id": "vic-alpine",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Alpine+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-001"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-002",
+    "manager_id": "vic-ararat",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Ararat+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-003",
+    "manager_id": "vic-ballarat",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Ballarat+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-002"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-004",
+    "manager_id": "vic-banyule",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Banyule+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-005",
+    "manager_id": "vic-bass-coast",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Bass+Coast+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-006",
+    "manager_id": "vic-baw-baw",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Baw+Baw+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-003"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-007",
+    "manager_id": "vic-bayside",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Bayside+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-008",
+    "manager_id": "vic-benalla",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Benalla+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-004 is quarantined; current reverification status: ROBOTS_UNAVAILABLE. Historical discovery referenced src-web-004, but current provenance verification did not succeed (ROBOTS_UNAVAILABLE); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-009",
+    "manager_id": "vic-boroondara",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Boroondara+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-005 is quarantined; current reverification status: ROBOTS_DENIED. Historical discovery referenced src-web-005, but current provenance verification did not succeed (ROBOTS_DENIED); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-010",
+    "manager_id": "vic-brimbank",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Brimbank+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-006"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-011",
+    "manager_id": "vic-buloke",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Buloke+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-012",
+    "manager_id": "vic-campaspe",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Campaspe+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-013",
+    "manager_id": "vic-cardinia",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Cardinia+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-007"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-014",
+    "manager_id": "vic-casey",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Casey+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-037"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-015",
+    "manager_id": "vic-central-goldfields",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Central+Goldfields+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-041"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-016",
+    "manager_id": "vic-colac-otway",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Colac+Otway+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-036"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-017",
+    "manager_id": "vic-corangamite",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Corangamite+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-038"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-018",
+    "manager_id": "vic-darebin",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Darebin+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-019",
+    "manager_id": "vic-east-gippsland",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=East+Gippsland+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-020",
+    "manager_id": "vic-frankston",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Frankston+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-040"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-021",
+    "manager_id": "vic-gannawarra",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Gannawarra+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-022",
+    "manager_id": "vic-glen-eira",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Glen+Eira+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-008"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-023",
+    "manager_id": "vic-glenelg",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Glenelg+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-039"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-024",
+    "manager_id": "vic-golden-plains",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Golden+Plains+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-009 is quarantined; current reverification status: ROBOTS_DENIED. Historical discovery referenced src-web-009, but current provenance verification did not succeed (ROBOTS_DENIED); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-025",
+    "manager_id": "vic-greater-bendigo",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Greater+Bendigo+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-026",
+    "manager_id": "vic-greater-dandenong",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Greater+Dandenong+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-027",
+    "manager_id": "vic-greater-geelong",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Greater+Geelong+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-010 is quarantined; current reverification status: ROBOTS_DENIED. Historical discovery referenced src-web-010, but current provenance verification did not succeed (ROBOTS_DENIED); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-028",
+    "manager_id": "vic-greater-shepparton",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Greater+Shepparton+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-011 is quarantined; current reverification status: ROBOTS_UNAVAILABLE. Historical discovery referenced src-web-011, but current provenance verification did not succeed (ROBOTS_UNAVAILABLE); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-029",
+    "manager_id": "vic-hepburn",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Hepburn+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-012"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-030",
+    "manager_id": "vic-hindmarsh",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Hindmarsh+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-031",
+    "manager_id": "vic-hobsons-bay",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Hobsons+Bay+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-013"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-032",
+    "manager_id": "vic-horsham",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Horsham+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-047"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-033",
+    "manager_id": "vic-hume",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Hume+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-014"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-034",
+    "manager_id": "vic-indigo",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Indigo+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-015"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-035",
+    "manager_id": "vic-kingston",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Kingston+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-016"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-036",
+    "manager_id": "vic-knox",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Knox+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-037",
+    "manager_id": "vic-latrobe",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Latrobe+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-046"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-038",
+    "manager_id": "vic-loddon",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Loddon+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-049"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-039",
+    "manager_id": "vic-macedon-ranges",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Macedon+Ranges+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-042"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-040",
+    "manager_id": "vic-manningham",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Manningham+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-041",
+    "manager_id": "vic-mansfield",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Mansfield+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-044"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-042",
+    "manager_id": "vic-maribyrnong",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Maribyrnong+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-017"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-043",
+    "manager_id": "vic-maroondah",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Maroondah+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-018"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-044",
+    "manager_id": "vic-melbourne",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Melbourne+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-045",
+    "manager_id": "vic-melton",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Melton+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-045"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-046",
+    "manager_id": "vic-merri-bek",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Merri-bek+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-019 is quarantined; current reverification status: ROBOTS_UNAVAILABLE. Historical discovery referenced src-web-019, but current provenance verification did not succeed (ROBOTS_UNAVAILABLE); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-047",
+    "manager_id": "vic-mildura",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Mildura+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-020"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-048",
+    "manager_id": "vic-mitchell",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Mitchell+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-049",
+    "manager_id": "vic-moira",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Moira+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-048"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-050",
+    "manager_id": "vic-monash",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Monash+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-021"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-051",
+    "manager_id": "vic-moonee-valley",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Moonee+Valley+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-052",
+    "manager_id": "vic-moorabool",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Moorabool+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-022"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-053",
+    "manager_id": "vic-mornington-peninsula",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Mornington+Peninsula+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-023"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-054",
+    "manager_id": "vic-mount-alexander",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Mount+Alexander+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-024"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-055",
+    "manager_id": "vic-moyne",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Moyne+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-025"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-056",
+    "manager_id": "vic-murrindindi",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Murrindindi+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-043"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-057",
+    "manager_id": "vic-nillumbik",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Nillumbik+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-050"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-058",
+    "manager_id": "vic-northern-grampians",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Northern+Grampians+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-059",
+    "manager_id": "vic-port-phillip",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Port+Phillip+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-026"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-060",
+    "manager_id": "vic-pyrenees",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Pyrenees+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-051"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-061",
+    "manager_id": "vic-borough-of-queenscliffe",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Borough+of+Queenscliffe+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-062",
+    "manager_id": "vic-south-gippsland",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=South+Gippsland+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-027"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-063",
+    "manager_id": "vic-southern-grampians",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Southern+Grampians+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-052"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-064",
+    "manager_id": "vic-stonnington",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Stonnington+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-028"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-065",
+    "manager_id": "vic-strathbogie",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Strathbogie+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-066",
+    "manager_id": "vic-surf-coast",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Surf+Coast+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-029"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-067",
+    "manager_id": "vic-swan-hill",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Swan+Hill+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-030"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-068",
+    "manager_id": "vic-towong",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Towong+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-054 is quarantined; current reverification status: ROBOTS_DENIED. Historical discovery referenced src-web-054, but current provenance verification did not succeed (ROBOTS_DENIED); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-069",
+    "manager_id": "vic-wangaratta",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Wangaratta+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-070",
+    "manager_id": "vic-warrnambool",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Warrnambool+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-071",
+    "manager_id": "vic-wellington",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Wellington+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-072",
+    "manager_id": "vic-west-wimmera",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=West+Wimmera+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-031"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-073",
+    "manager_id": "vic-whitehorse",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Whitehorse+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-053"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-074",
+    "manager_id": "vic-whittlesea",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Whittlesea+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-032"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-075",
+    "manager_id": "vic-wodonga",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Wodonga+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "NO_RESULT",
+    "source_ids": [],
+    "note": "A broad web discovery query was completed in this pass but no authoritative council source surfaced in the returned results. This is not a claim that no source exists; follow-up search is required.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-076",
+    "manager_id": "vic-wyndham",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Wyndham+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-033"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-077",
+    "manager_id": "vic-yarra",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Yarra+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "ACCESS_BLOCKED",
+    "source_ids": [],
+    "note": "Prior discovered source src-web-034 is quarantined; current reverification status: ROBOTS_DENIED. Historical discovery referenced src-web-034, but current provenance verification did not succeed (ROBOTS_DENIED); the source remains quarantined and is not live.",
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-078",
+    "manager_id": "vic-yarra-ranges",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Yarra+Ranges+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-035"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  },
+  {
+    "id": "check-web-079",
+    "manager_id": "vic-yarriambiack",
+    "subject": "weed_management",
+    "searched_url": "https://www.google.com/search?q=Yarriambiack+Council+Victoria+weed+management+herbicide+vegetation+management+mulch",
+    "searched_at": "2026-09-06T08:30:00Z",
+    "outcome": "SOURCE_FOUND",
+    "source_ids": [
+      "src-web-055"
+    ],
+    "note": null,
+    "performed_by": "MODEL",
+    "recheck_due": "2026-10-06T00:00:00Z"
+  }
+]

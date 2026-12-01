@@ -1,0 +1,905 @@
+[
+  {
+    "id": "cand-web-001",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:21+00:00",
+    "manager_id": "vic-alpine",
+    "place_id": null,
+    "source_ids": [
+      "src-web-001"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-002",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:22+00:00",
+    "manager_id": "vic-ballarat",
+    "place_id": null,
+    "source_ids": [
+      "src-web-002"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-003",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:24+00:00",
+    "manager_id": "vic-baw-baw",
+    "place_id": null,
+    "source_ids": [
+      "src-web-003"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-006",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:30+00:00",
+    "manager_id": "vic-brimbank",
+    "place_id": null,
+    "source_ids": [
+      "src-web-006"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-007",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:31+00:00",
+    "manager_id": "vic-cardinia",
+    "place_id": null,
+    "source_ids": [
+      "src-web-007"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-008",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:32+00:00",
+    "manager_id": "vic-glen-eira",
+    "place_id": null,
+    "source_ids": [
+      "src-web-008"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-012",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:39+00:00",
+    "manager_id": "vic-hepburn",
+    "place_id": null,
+    "source_ids": [
+      "src-web-012"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-013",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:45+00:00",
+    "manager_id": "vic-hobsons-bay",
+    "place_id": null,
+    "source_ids": [
+      "src-web-013"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-014",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:46+00:00",
+    "manager_id": "vic-hume",
+    "place_id": null,
+    "source_ids": [
+      "src-web-014"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-015",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:48+00:00",
+    "manager_id": "vic-indigo",
+    "place_id": null,
+    "source_ids": [
+      "src-web-015"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-016",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:50+00:00",
+    "manager_id": "vic-kingston",
+    "place_id": null,
+    "source_ids": [
+      "src-web-016"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-017",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:51+00:00",
+    "manager_id": "vic-maribyrnong",
+    "place_id": null,
+    "source_ids": [
+      "src-web-017"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-018",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:53+00:00",
+    "manager_id": "vic-maroondah",
+    "place_id": null,
+    "source_ids": [
+      "src-web-018"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-020",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:55+00:00",
+    "manager_id": "vic-mildura",
+    "place_id": null,
+    "source_ids": [
+      "src-web-020"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-021",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:57+00:00",
+    "manager_id": "vic-monash",
+    "place_id": null,
+    "source_ids": [
+      "src-web-021"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-022",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:12:58+00:00",
+    "manager_id": "vic-moorabool",
+    "place_id": null,
+    "source_ids": [
+      "src-web-022"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-023",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:00+00:00",
+    "manager_id": "vic-mornington-peninsula",
+    "place_id": null,
+    "source_ids": [
+      "src-web-023"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-024",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:01+00:00",
+    "manager_id": "vic-mount-alexander",
+    "place_id": null,
+    "source_ids": [
+      "src-web-024"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-025",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:03+00:00",
+    "manager_id": "vic-moyne",
+    "place_id": null,
+    "source_ids": [
+      "src-web-025"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-026",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:04+00:00",
+    "manager_id": "vic-port-phillip",
+    "place_id": null,
+    "source_ids": [
+      "src-web-026"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-027",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:05+00:00",
+    "manager_id": "vic-south-gippsland",
+    "place_id": null,
+    "source_ids": [
+      "src-web-027"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-028",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:07+00:00",
+    "manager_id": "vic-stonnington",
+    "place_id": null,
+    "source_ids": [
+      "src-web-028"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-029",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:09+00:00",
+    "manager_id": "vic-surf-coast",
+    "place_id": null,
+    "source_ids": [
+      "src-web-029"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-030",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:10+00:00",
+    "manager_id": "vic-swan-hill",
+    "place_id": null,
+    "source_ids": [
+      "src-web-030"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-031",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:12+00:00",
+    "manager_id": "vic-west-wimmera",
+    "place_id": null,
+    "source_ids": [
+      "src-web-031"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-032",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:14+00:00",
+    "manager_id": "vic-whittlesea",
+    "place_id": null,
+    "source_ids": [
+      "src-web-032"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-033",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:16+00:00",
+    "manager_id": "vic-wyndham",
+    "place_id": null,
+    "source_ids": [
+      "src-web-033"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-035",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:19+00:00",
+    "manager_id": "vic-yarra-ranges",
+    "place_id": null,
+    "source_ids": [
+      "src-web-035"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-036",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:20+00:00",
+    "manager_id": "vic-colac-otway",
+    "place_id": null,
+    "source_ids": [
+      "src-web-036"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weed Control.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council weed-control program page; program schedule and treatment methods.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-037",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:22+00:00",
+    "manager_id": "vic-casey",
+    "place_id": null,
+    "source_ids": [
+      "src-web-037"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Identify and remove weeds.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council weed guidance and public-space weed reporting page.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-038",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:24+00:00",
+    "manager_id": "vic-corangamite",
+    "place_id": null,
+    "source_ids": [
+      "src-web-038"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Council calls landowners to join war on ragwort.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council roadside weed-program source; dated program and treatment context.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-039",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:25+00:00",
+    "manager_id": "vic-glenelg",
+    "place_id": null,
+    "source_ids": [
+      "src-web-039"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Roadside Weeds and Pest Animal Control.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council roadside weeds and pest-control program page.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-040",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:27+00:00",
+    "manager_id": "vic-frankston",
+    "place_id": null,
+    "source_ids": [
+      "src-web-040"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Council acts on weed control following community feedback.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Historical official council source describing weed-control approach and restrictions.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-041",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:29+00:00",
+    "manager_id": "vic-central-goldfields",
+    "place_id": null,
+    "source_ids": [
+      "src-web-041"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Maintenance and Open Spaces.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council open-space maintenance page identifying weed management and roadside spraying duties.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-042",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:31+00:00",
+    "manager_id": "vic-macedon-ranges",
+    "place_id": null,
+    "source_ids": [
+      "src-web-042"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Council weed management program.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council weed-management program page for roadsides and reserves.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-043",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:32+00:00",
+    "manager_id": "vic-murrindindi",
+    "place_id": null,
+    "source_ids": [
+      "src-web-043"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Trees, Vegetation and Weeds.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council vegetation and weeds hub, including reserve and roadside management.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-044",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:34+00:00",
+    "manager_id": "vic-mansfield",
+    "place_id": null,
+    "source_ids": [
+      "src-web-044"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weeds.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council weeds page with roadside weed program material.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-045",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:35+00:00",
+    "manager_id": "vic-melton",
+    "place_id": null,
+    "source_ids": [
+      "src-web-045"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weeds and pest animals.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council weeds and pest animals information.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-046",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:38+00:00",
+    "manager_id": "vic-latrobe",
+    "place_id": null,
+    "source_ids": [
+      "src-web-046"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weeds and Invasive Animals.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council weeds and invasive animals page, including Council-managed roadside reporting.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-047",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:40+00:00",
+    "manager_id": "vic-horsham",
+    "place_id": null,
+    "source_ids": [
+      "src-web-047"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Stop bindii before it seeds.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Official dated council source on targeted weed treatment in reserves, paths and open space.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-048",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:42+00:00",
+    "manager_id": "vic-moira",
+    "place_id": null,
+    "source_ids": [
+      "src-web-048"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Roadside Weed & Pest Animal Control Management Plan 2020-2027.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Official council roadside weed and pest-control management plan.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-049",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:43+00:00",
+    "manager_id": "vic-loddon",
+    "place_id": null,
+    "source_ids": [
+      "src-web-049"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Landowner responsibilities.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council page describing annual roadside weed-control program and treatment context.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-050",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:45+00:00",
+    "manager_id": "vic-nillumbik",
+    "place_id": null,
+    "source_ids": [
+      "src-web-050"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weeds.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council weeds information and responsibility guidance.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-051",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:47+00:00",
+    "manager_id": "vic-pyrenees",
+    "place_id": null,
+    "source_ids": [
+      "src-web-051"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Weeds and Pests.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council weeds and pests page, including local road-reserve responsibilities.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-052",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:48+00:00",
+    "manager_id": "vic-southern-grampians",
+    "place_id": null,
+    "source_ids": [
+      "src-web-052"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Pest and Weed Control.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Current council pest and weed-control page for Council-managed land.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-053",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:50+00:00",
+    "manager_id": "vic-whitehorse",
+    "place_id": null,
+    "source_ids": [
+      "src-web-053"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Environmental and Noxious Weeds of Whitehorse.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Council weed page describing multiple control methods including herbicide and non-chemical methods.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "candidate-src-web-055",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:53+00:00",
+    "manager_id": "vic-yarriambiack",
+    "place_id": null,
+    "source_ids": [
+      "src-web-055"
+    ],
+    "proposed_claim": "Official source located for reviewer assessment: Other Plans, Strategies and Publications.",
+    "claim_type": "SOURCE_DISCOVERY",
+    "known": "Official council publications index listing roadside weed and rabbit control plan.",
+    "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Re-fetched from the publisher and byte-hashed. Requires human claim review before publication."
+  },
+  {
+    "id": "cand-web-028-2",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:07+00:00",
+    "manager_id": "vic-stonnington",
+    "place_id": null,
+    "source_ids": [
+      "src-web-028"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Split from cand-web-028 so this row can carry one claim. Same source, same verified bytes. Still requires human claim review before publication.",
+    "split_from": "cand-web-028"
+  },
+  {
+    "id": "cand-web-028-3",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:07+00:00",
+    "manager_id": "vic-stonnington",
+    "place_id": null,
+    "source_ids": [
+      "src-web-028"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Split from cand-web-028 so this row can carry one claim. Same source, same verified bytes. Still requires human claim review before publication.",
+    "split_from": "cand-web-028"
+  },
+  {
+    "id": "cand-web-028-4",
+    "stage": "CANDIDATE_SOURCE",
+    "proposed_by": "CRAWLER",
+    "proposed_at": "2026-09-06T12:13:07+00:00",
+    "manager_id": "vic-stonnington",
+    "place_id": null,
+    "source_ids": [
+      "src-web-028"
+    ],
+    "proposed_claim": "",
+    "claim_type": "",
+    "known": [],
+    "unknown": [],
+    "reviewer_id": null,
+    "reviewed_at": null,
+    "review_note": "Split from cand-web-028 so this row can carry one claim. Same source, same verified bytes. Still requires human claim review before publication.",
+    "split_from": "cand-web-028"
+  }
+]

@@ -1,0 +1,42 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/* /land-managers: uses the site's existing hero/section/prose/btn classes; only layout helpers here. */
+.lm .lm-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0 .8rem; }
+.lm .lm-trust { font-size: .9rem; color: var(--ink-muted); }
+.lm .lm-lede { color: var(--ink-muted); max-width: 64ch; }
+.lm .lm-note { font-size: .86rem; color: var(--ink-muted); max-width: 70ch; }
+.lm .lm-two { display: grid; gap: 2rem; }
+@media (min-width: 56rem) { .lm .lm-two { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; } }
+.lm .lm-fact { border: 1px solid var(--hairline-bright); border-left: 3px solid var(--brand-violet, #9945FF); padding: 1rem 1.1rem; background: var(--panel); }
+.lm .lm-fact-k { font: 600 .7rem var(--font-data); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); margin: 0 0 .4rem; }
+.lm .lm-fact p { margin: 0; }
+.lm .lm-journey { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.lm .lm-journey li { display: flex; gap: .8rem; padding: 1rem; background: var(--obsidian); border: 1px solid var(--hairline); min-width: 0; }
+.lm .lm-journey strong { color: var(--ink); }
+.lm .lm-journey p { margin: .3rem 0 0; font-size: .9rem; color: var(--ink-muted); }
+.lm .lm-n { font: 700 .8rem var(--font-data); color: var(--brand-violet-text, #A866FF); min-width: 1.4rem; }
+.lm .lm-cols { display: grid; gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 1rem 0; }
+.lm .lm-cols > div { background: var(--obsidian); padding: 1rem; }
+.lm .lm-cols h3 { margin: 0 0 .5rem; font-size: 1rem; }
+.lm .lm-cols ul, .lm .lm-infer ul { margin: 0; padding-left: 1.1rem; color: var(--ink-muted); font-size: .92rem; }
+.lm .lm-cols li, .lm .lm-infer li { margin: .25rem 0; }
+.lm .lm-states { display: grid; gap: .6rem; margin: 1rem 0; }
+.lm .lm-states > div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: .8rem; align-items: baseline; }
+.lm .lm-states dt, .lm .lm-states dd { margin: 0; }
+.lm .lm-states dd { color: var(--ink-muted); }
+@media (max-width: 34rem) { .lm .lm-states > div { grid-template-columns: minmax(0, 1fr); gap: .2rem; } }
+.lm .lm-state { display: inline-block; font: 700 .7rem var(--font-data); letter-spacing: .06em; text-transform: uppercase; padding: .15rem .5rem; border: 1px solid; color: var(--ink); }
+.lm .lm-state[data-state="OFFICIAL"] { border-color: var(--document); background: rgba(79, 179, 200, .16); }
+.lm .lm-state[data-state="CORROBORATED"] { border-color: #F4F6F9; background: rgba(244, 246, 249, .08); }
+.lm .lm-state[data-state="LOCATION-RECORDED"] { border-color: var(--document); border-style: dashed; }
+.lm .lm-state[data-state="UNKNOWN"] { border-color: #AAB0BA; background: rgba(170, 176, 186, .1); }
+.lm .lm-state[data-state="CAUTION"] { border-color: var(--stale); background: rgba(184, 134, 63, .16); }
+.lm .lm-simple { padding-left: 1.2rem; color: var(--ink-muted); }
+.lm .lm-simple li { margin: .45rem 0; }
+.lm .lm-infer { display: grid; gap: .8rem; }
+.lm .lm-infer > div { border: 1px solid var(--hairline); padding: .8rem 1rem; }
+.lm .lm-infer > div:last-child { border-left: 3px solid var(--stale); }
+.lm .lm-infer h3 { margin: 0 0 .4rem; font-size: 1rem; }

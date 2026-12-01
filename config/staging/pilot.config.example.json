@@ -1,0 +1,63 @@
+{
+  "_read_me": "SYNTHETIC EXAMPLE ONLY (fictional council, fictional provider, example.* hosts). Shows a complete, valid configuration including an imagery provider. Used by tests/pilot_config.test.ts.",
+  "operator": "substriva:example-operator",
+  "provisioned_at": "2026-10-06T00:00:00Z",
+  "access": { "team_domain": "https://substriva-example.cloudflareaccess.com" },
+  "organisation": {
+    "id": "org_example_shire",
+    "name": "EXAMPLE SHIRE COUNCIL (fictional)",
+    "slug": "example-shire-council",
+    "type": "COUNCIL",
+    "lga_name": "Example Shire",
+    "official_domain": "example-shire.example",
+    "official_website": "https://www.example-shire.example",
+    "verification": {
+      "verified_by": "substriva:example-operator",
+      "verified_at": "2026-10-05T23:00:00Z",
+      "method": "Call-back to the council switchboard number published on the council website",
+      "official_contact_source": "www.example-shire.example/contact (fictional)"
+    }
+  },
+  "pilot": { "name": "Example Reserve pilot (fictional)", "bbox": [145.2137, -37.7792, 145.2159, -37.7779] },
+  "gis": {
+    "allowed_hosts": ["gis.example-shire.example"],
+    "layer_urls": ["https://gis.example-shire.example/arcgis/rest/services/OpenSpace/GardenBeds/FeatureServer/0"],
+    "credential_secret_name": "ORGSECRET_ORG_EXAMPLE_SHIRE__GIS_TOKEN"
+  },
+  "imagery": {
+    "provider_selected": true,
+    "source_id": "img_example_ortho_2026",
+    "label": "Example Shire orthophoto March 2026",
+    "provider": "Example Aerial Pty Ltd (fictional)",
+    "service_type": "XYZ",
+    "url_template": "https://tiles.example-aerial.example/ortho/2026-03/{z}/{x}/{y}.jpg",
+    "access_mode": "PROXY",
+    "credential": { "secret_name": "ORGSECRET_ORG_EXAMPLE_SHIRE__ORTHO_KEY", "placement": "HEADER", "name": "X-Api-Key", "prefix": null },
+    "tile_min_zoom": 12,
+    "tile_max_zoom": 21,
+    "native_gsd_m": 0.075,
+    "capture_date": "2026-03-12",
+    "capture_date_basis": "PROVIDER_METADATA",
+    "positional_accuracy_m": null,
+    "accuracy_basis": null,
+    "source_crs": "GDA2020 / Web Mercator tiles",
+    "horizontal_datum": "GDA2020",
+    "coverage": [145.10, -37.85, 145.35, -37.70],
+    "attribution": "(c) Example Aerial Pty Ltd 2026 (fictional)",
+    "licence_basis": "Council licence EXA-0001 permits display to council staff in third-party viewers.",
+    "limitations": ["Capture date applies to the mosaic, not to every tile", "Positional accuracy not stated by the provider"],
+    "licence_confirmation": {
+      "confirmed_by": "A. Example (fictional)",
+      "role": "Manager Spatial Services, Example Shire Council",
+      "date": "2026-10-04",
+      "document_ref": "email 2026-10-04 'Imagery licence - Substriva pilot'",
+      "permits_server_side_proxy_display": true,
+      "permits_private_browser_cache_seconds": 3600
+    }
+  },
+  "members": [
+    { "email": "first.land.manager@example-shire.example", "role": "ORG_ADMIN", "access_subject": "00000000-example-subject-0001", "publisher": false },
+    { "email": "reviewer@example-shire.example", "role": "REVIEWER", "access_subject": "00000000-example-subject-0002", "publisher": true },
+    { "email": "not.yet.signed.in@example-shire.example", "role": "READ_ONLY", "access_subject": null }
+  ]
+}

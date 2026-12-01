@@ -1,0 +1,14 @@
+# Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+# If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+name = "substriva-operator-housekeeping"
+main = "workers/operator-housekeeping.js"
+compatibility_date = "2026-09-20"
+
+[triggers]
+crons = ["23 3 * * *"]
+
+[[d1_databases]]
+binding = "PARTNERS_DB"
+database_name = "substriva-partners"
+database_id = "REDACTED_D1_DATABASE_ID"

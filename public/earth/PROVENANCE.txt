@@ -1,0 +1,22 @@
+﻿SUBSTRIVA EARTH HERO - DATA PROVENANCE
+
+Natural Earth II with Shaded Relief and Water
+Source:
+https://www.naturalearthdata.com/downloads/10m-raster-data/10m-natural-earth-2/
+
+Downloaded asset:
+https://naturalearth.s3.amazonaws.com/10m_raster/NE2_LR_LC_SR_W.zip
+
+Natural Earth Terms of Use:
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Natural Earth raster and vector map data are public domain and may be used,
+modified and redistributed for commercial projects. This local JPEG is a
+downscaled derivative used only as a visual-navigation texture.
+
+State markers in Substriva's Earth hero are approximate navigation anchors.
+They are not cadastral, surveyed, ownership, treatment, or evidence geometry.
+
+Renderer:
+Three.js (MIT License)
+https://threejs.org/

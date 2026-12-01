@@ -1,0 +1,109 @@
+/*
+ * Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ */
+/* Australia-first national selector. Neutral fills: colour never encodes coverage. */
+.na { --na-violet: #8b7bc4; --na-violet-soft: rgba(139, 123, 196, .16); --na-amber: #d7a64a; display: grid; gap: 1.5rem; }
+.na-full { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; }
+.na-hero { grid-template-columns: 1fr; }
+@media (max-width: 980px) { .na-full { grid-template-columns: 1fr; } }
+
+.na-map { margin: 0; position: relative; }
+.na-map svg { width: 100%; height: auto; display: block; overflow: visible; }
+.na-map figcaption { font-size: .7rem; color: var(--ink-faint); margin-top: .5rem; max-width: 60ch; line-height: 1.45; }
+.na-state {
+  fill: #19211f; stroke: #3c4a47; stroke-width: 1.1; cursor: pointer; vector-effect: non-scaling-stroke;
+  transition: fill .25s ease, stroke .25s ease;
+}
+.na-state.is-hover, .na-state:hover { fill: #202b28; stroke: #6b7c78; }
+.na-state:focus-visible { outline: none; stroke: var(--document); stroke-width: 2.5; }
+.na-state.is-selected { fill: var(--na-violet-soft); stroke: var(--na-violet); stroke-width: 2; }
+.na-state[data-maturity='first_workbench'] { stroke: #5d5390; }
+.na-state[data-maturity='first_workbench'].is-selected { stroke: var(--na-violet); }
+.na-leader { stroke: #56645f; stroke-width: 1; }
+.na-label { pointer-events: none; }
+.na-code { font: 600 22px var(--font-data); fill: #cfd8d5; letter-spacing: .08em; }
+.na-label.is-selected .na-code { fill: #fff; }
+.na-chip-text { font: 600 11px var(--font-data); fill: var(--na-violet); letter-spacing: .14em; }
+
+.na-side { display: grid; gap: 1rem; align-content: start; }
+.na-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 1px; }
+.na-hero .na-list { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+.na-pick {
+  display: grid; grid-template-columns: auto 1fr; grid-template-areas: 'code name' 'dot maturity'; gap: .15rem .6rem; align-items: center;
+  text-align: left; background: var(--obsidian); color: var(--ink); border: 0; box-shadow: 0 0 0 1px var(--hairline); padding: .7rem .8rem; font: inherit; cursor: pointer; min-height: 44px;
+  transition: background .2s ease;
+}
+.na-pick:hover { background: var(--panel); }
+.na-pick:focus-visible { outline: 2px solid var(--document); outline-offset: -2px; }
+.na-pick.is-selected { background: var(--na-violet-soft); box-shadow: inset 3px 0 0 var(--na-violet); }
+.na-pick-code { grid-area: code; font: 600 .74rem var(--font-data); color: var(--na-violet); letter-spacing: .1em; }
+.na-pick-name { grid-area: name; font-size: .84rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.na-dot { grid-area: dot; width: 8px; height: 8px; border-radius: 50%; display: inline-block; justify-self: center; }
+.na-pick-maturity { grid-area: maturity; font-size: .72rem; color: var(--ink-faint); }
+.na-dot-first_workbench { background: var(--na-violet); box-shadow: 0 0 0 3px rgba(139,123,196,.18); }
+.na-dot-source_discovery { background: transparent; border: 1.5px solid var(--na-amber); }
+.na-dot-not_yet_assessed { background: transparent; border: 1.5px dashed #6b7672; }
+
+.na-panel { border: 1px solid var(--hairline); background: linear-gradient(180deg, rgba(255,255,255,.02), transparent); padding: 1.2rem; min-height: 11rem; animation: na-in .3s ease; }
+@keyframes na-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .na-panel { animation: none; } .na-state, .na-pick { transition: none; } }
+.na-kicker { font: 600 .68rem var(--font-data); letter-spacing: .14em; color: var(--na-violet); }
+.na-panel h3 { margin: .35rem 0 .4rem; font-size: 1.35rem; }
+.na-panel p { color: var(--ink-muted); margin: .4rem 0; max-width: 62ch; }
+.na-facts { margin: .6rem 0; padding-left: 1.1rem; color: var(--ink); font-size: .9rem; }
+.na-facts li { margin: .25rem 0; }
+.na-layers { width: 100%; border-collapse: collapse; font-size: .84rem; margin: .6rem 0; }
+.na-layers caption { text-align: left; font: 600 .66rem var(--font-data); letter-spacing: .12em; color: var(--ink-faint); padding-bottom: .3rem; text-transform: uppercase; }
+.na-layers th, .na-layers td { border-top: 1px solid var(--hairline); padding: .45rem 0; text-align: left; font-weight: 400; }
+.na-layers td { text-align: right; color: var(--ink-faint); font-family: var(--font-data); font-size: .74rem; }
+.na-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; }
+.na-actions .btn { min-height: 44px; }
+.na-legend { display: grid; gap: .5rem; margin: 0; font-size: .8rem; }
+.na-legend div { display: grid; grid-template-columns: 11rem 1fr; gap: .6rem; }
+.na-legend dt { display: flex; align-items: center; gap: .5rem; color: var(--ink); }
+.na-legend dd { margin: 0; color: var(--ink-faint); }
+@media (max-width: 560px) { .na-legend div { grid-template-columns: 1fr; gap: .1rem; } }
+.na-fine { font-size: .76rem; color: var(--ink-faint); }
+
+/* Home hero: copy + map in the first viewport */
+.af-hero { padding: 3.2rem 0 2.5rem; border-bottom: 1px solid var(--hairline);
+  background: radial-gradient(circle at 78% 30%, rgba(139,123,196,.09), transparent 38%), radial-gradient(circle at 12% 80%, rgba(79,179,200,.05), transparent 30%); }
+.af-hero-grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 2.5rem; align-items: center; }
+@media (max-width: 980px) { .af-hero-grid { grid-template-columns: 1fr; gap: 1.5rem; } .af-hero { padding-top: 2rem; } }
+.af-eyebrow { font: 600 .74rem var(--font-data); letter-spacing: .16em; text-transform: uppercase; color: var(--document); }
+.af-hero h1 { font-size: clamp(1.75rem, 3.2vw, 2.7rem); line-height: 1.1; margin: .8rem 0 1rem; max-width: 22ch; letter-spacing: -.01em; }
+.af-lede { color: var(--ink-muted); max-width: 58ch; font-size: 1.05rem; }
+.af-today { color: var(--ink); font-size: .92rem; border-left: 2px solid #8b7bc4; padding-left: .8rem; max-width: 58ch; }
+.af-trust { font-weight: 600; letter-spacing: .01em; }
+.af-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.3rem 0 1rem; }
+.af-actions .btn { min-height: 46px; }
+.af-independence { font-size: .86rem; color: var(--ink-muted); }
+.af-section-head { max-width: 62ch; margin-bottom: 1.4rem; }
+.af-section-head h2 { margin: .4rem 0; }
+.af-section-head p { color: var(--ink-muted); }
+.af-origin { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2.5rem; align-items: start; }
+@media (max-width: 980px) { .af-origin { grid-template-columns: 1fr; } }
+.af-origin p { color: var(--ink-muted); max-width: 62ch; }
+.af-invite { border: 1px solid var(--hairline); padding: 1.5rem; background: rgba(255,255,255,.015); }
+.af-invite p { color: var(--ink-muted); max-width: 70ch; }
+
+/* Mobile: the national map follows the headline directly, so the first screen is Australia. */
+@media (max-width: 980px) {
+  .af-hero-grid > .af-copy { display: contents; }
+  .af-hero-grid > .af-copy > * { order: 3; }
+  .af-hero-grid > .af-copy > .af-eyebrow { order: 1; }
+  .af-hero-grid > .af-copy > h1 { order: 1; margin-bottom: .2rem; }
+  .af-hero-grid > .na-hero { order: 2; }
+  .af-hero-grid { gap: 1rem; }
+}
+@media (max-width: 560px) {
+  .af-hero h1 { font-size: 1.55rem; }
+  .na-hero .na-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .na-code { font-size: 26px; }
+}
+/* /atlas: compact heading so the map is in the first viewport. */
+.af-atlas-hero { padding: 2.2rem 0 1.2rem; }
+.af-atlas-hero h1 { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.15; max-width: 30ch; margin: .5rem 0; }
+.af-atlas-hero p { max-width: 75ch; color: var(--ink-muted); }

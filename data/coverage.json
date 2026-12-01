@@ -1,0 +1,199 @@
+{
+  "schema": "substriva.coverage.v1",
+  "exported_at": "2026-10-20T12:00:00Z",
+  "source": "Snapshot of the registry-derived layers in /api/coverage (src/coverage/layers.ts) taken 20 Oct 2026; replaced at runtime by /api/coverage. Layers with no registered source are UNKNOWN.",
+  "rows": [
+    {
+      "jurisdiction": "ACT",
+      "product": "ENROOFE",
+      "layer": "dog_access_geometry",
+      "layer_label": "Dog-access areas",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "ACT",
+      "product": "SHARED",
+      "layer": "land_custodian",
+      "layer_label": "Land custodians",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "AU",
+      "product": "SHARED",
+      "layer": "lga_boundary_geoscape",
+      "layer_label": "Council boundaries (Geoscape)",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "AU",
+      "product": "SHARED",
+      "layer": "lga_statistical_boundary",
+      "layer_label": "Council areas (ABS statistical)",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "AU",
+      "product": "SHARED",
+      "layer": "protected_areas",
+      "layer_label": "Protected areas",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "ENROOFE",
+      "layer": "closures_alerts",
+      "layer_label": "Park closures and alerts",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "ENROOFE",
+      "layer": "dog_access_policy",
+      "layer_label": "Dog-access policy",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "SHARED",
+      "layer": "crown_reserve_manager",
+      "layer_label": "Crown reserve managers",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "SHARED",
+      "layer": "lga_boundary",
+      "layer_label": "Council boundaries",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "SHARED",
+      "layer": "parks_estate",
+      "layer_label": "Parks estate",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NSW",
+      "product": "SUBSTRIVA",
+      "layer": "pesticide_notification",
+      "layer_label": "Pesticide notifications",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "NT",
+      "product": "SHARED",
+      "layer": "parks_estate",
+      "layer_label": "Parks estate",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "QLD",
+      "product": "ENROOFE",
+      "layer": "dog_access_policy",
+      "layer_label": "Dog-access policy",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "QLD",
+      "product": "SHARED",
+      "layer": "lga_boundary",
+      "layer_label": "Council boundaries",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "SA",
+      "product": "SHARED",
+      "layer": "parks_estate",
+      "layer_label": "Parks estate",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "TAS",
+      "product": "SHARED",
+      "layer": "crown_reserve_classification",
+      "layer_label": "Crown reserve classification",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "VIC",
+      "product": "SHARED",
+      "layer": "lga_boundary",
+      "layer_label": "Council boundaries",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "WA",
+      "product": "SHARED",
+      "layer": "lga_boundary",
+      "layer_label": "Council boundaries",
+      "state": "UNKNOWN",
+      "as_of": null,
+      "evidence_note": "No coverage assertion recorded. Nothing can be concluded from a blank."
+    },
+    {
+      "jurisdiction": "VIC",
+      "product": "SHARED",
+      "layer": "public_land_manager_attribute",
+      "layer_label": "Public-land manager attribute",
+      "state": "SOURCE_CONNECTED",
+      "as_of": "2026-10-19T22:00:43.911Z",
+      "evidence_note": "PLM25 is registered and retrieved; nothing from it is reconciled into published records. The custodian advises using its manager attribute with care. Map geometry covers a partial eastern-metropolitan benchmark extent only.",
+      "source_id": "src_vic_plm25_20260926"
+    },
+    {
+      "jurisdiction": "VIC",
+      "product": "SHARED",
+      "layer": "crown_land_tenure",
+      "layer_label": "Crown land tenure",
+      "state": "SOURCE_CONNECTED",
+      "as_of": "2026-10-19T22:00:43.337Z",
+      "evidence_note": "Vicmap Crown Land Tenure is registered and retrieved; nothing from it is reconciled into published records. Tenure does not by itself establish who manages the land.",
+      "source_id": "src_vic_crown_tenure_rest_20260926"
+    },
+    {
+      "jurisdiction": "VIC",
+      "product": "SHARED",
+      "layer": "property_parcels",
+      "layer_label": "Property parcels (reference)",
+      "state": "SOURCE_CONNECTED",
+      "as_of": "2026-10-19T22:00:44.258Z",
+      "evidence_note": "Vicmap Property is registered and retrieved for parcel lookup only. A parcel boundary does not establish who manages the land.",
+      "source_id": "src_vic_vicmap_property_rest_20260926"
+    }
+  ]
+}

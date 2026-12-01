@@ -1,0 +1,27 @@
+{
+  "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+  "custodian_version_dates": {
+    "max": "2026-09-29T00:00:00Z",
+    "min": "2026-09-29T00:00:00Z"
+  },
+  "feature_count": 102,
+  "filter": "lga_name='MAROONDAH'",
+  "filter_field": "lga_name",
+  "id": "plm25",
+  "licence": "CC BY 4.0",
+  "number_matched": 102,
+  "provenance_note": "RECONSTRUCTED 2026-09-30 from the operator run (RUN_EVIDENCE/RUN_LOGS/02 and 03, SUBSTRIVA_CLAUDE_RECOVERY_HANDOFF_20260930). numberMatched observed 2026-09-30T02:34:41Z; fetch completed by 12:37 AEST (02:37Z). Raw SHA-256 matches the handoff SHA256_MANIFEST.",
+  "raw_file": "data/spatial/raw/plm25.json",
+  "raw_hash_basis": "canonical JSON of merged features (sort_keys, compact)",
+  "raw_sha256": "5ab39c27ddae8f217d479668bd0b69a331ac1ca59bc49938d81bcb163a24a894",
+  "requests": [
+    {
+      "features": 102,
+      "note": "per-response hash not available: original fetch record not included in the handoff",
+      "url": "https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform:plm25&outputFormat=application/json&srsName=urn:ogc:def:crs:EPSG::4326&count=2000&startIndex=0&cql_filter=lga_name='MAROONDAH'"
+    }
+  ],
+  "retrieved_at": "2026-09-30T02:37:00+00:00",
+  "sort_key": "plm_id",
+  "tool": "substriva-spatial-fetch/1.0.0"
+}

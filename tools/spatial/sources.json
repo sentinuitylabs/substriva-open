@@ -1,0 +1,144 @@
+{
+  "registry": "substriva-spatial-sources",
+  "registry_version": "1.0",
+  "compiled_at": "2026-09-30",
+  "read_this_first": "Every geometry Substriva draws must trace to one entry here. Licence and currency were read from the public listings on 30 September 2026 and must be re-checked before each release. 'legal_status' says what a boundary IS, so nothing statistical or cartographic is ever presented as a legal or cadastral boundary.",
+  "sources": [
+    {
+      "id": "ne_admin1_v5_1_2",
+      "name": "Natural Earth 1:10m Admin-1 states and provinces, v5.1.2",
+      "custodian": "Natural Earth (community project)",
+      "licence": "Public domain",
+      "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth.",
+      "access": {
+        "kind": "http_file",
+        "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson",
+        "pinned_sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5"
+      },
+      "legal_status": "CARTOGRAPHIC_APPROXIMATION",
+      "legal_status_note": "Navigation outline of states and territories at 1:10m. Not an administrative, statistical or cadastral boundary.",
+      "used_for_levels": ["australia", "victoria"],
+      "commercial_use": "permitted",
+      "redistribution": "permitted"
+    },
+    {
+      "id": "abs_asgs3_ste_2021",
+      "name": "ABS ASGS Edition 3 (2021) State and Territory boundaries",
+      "custodian": "Australian Bureau of Statistics",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+      "attribution": "Source: Australian Bureau of Statistics, ASGS Edition 3, CC BY 4.0.",
+      "access": {
+        "kind": "manual_download",
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files"
+      },
+      "legal_status": "STATISTICAL_APPROXIMATION",
+      "legal_status_note": "Statistical geography. Suitable upgrade for national navigation; still not a legal boundary.",
+      "used_for_levels": [],
+      "status": "OPTIONAL_UPGRADE_NOT_FETCHED",
+      "commercial_use": "permitted with attribution",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "id": "vicmap_admin_lga_polygon",
+      "name": "Vicmap Admin - Local Government Area (LGA) Polygon Aligned to Property",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://discover.data.vic.gov.au/dataset/vicmap-admin-local-government-area-lga-polygon-aligned-to-property",
+      "attribution": "© State of Victoria (Department of Transport and Planning). Vicmap Admin, used under CC BY 4.0. The State of Victoria does not endorse Substriva.",
+      "access": {
+        "kind": "wfs",
+        "endpoint": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+        "type_name": "open-data-platform:lga_polygon",
+        "filter_candidates": ["lga_name", "abb_name", "gazetted_lga_name"],
+        "filter_value": "MAROONDAH",
+        "listing_last_updated_observed": "2026-09-26"
+      },
+      "legal_status": "ADMINISTRATIVE_BOUNDARY_ALIGNED_TO_PROPERTY",
+      "legal_status_note": "Authoritative Victorian administrative boundary aligned to the property layer. It is the municipal boundary as Vicmap records it, not a survey. Use it for context, not for legal determinations.",
+      "used_for_levels": ["municipality"],
+      "commercial_use": "permitted with attribution",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "id": "plm25",
+      "name": "Public Land Management (PLM25)",
+      "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://discover.data.vic.gov.au/dataset/public-land-management-plm25",
+      "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25), used under CC BY 4.0. The State of Victoria does not endorse Substriva or verify its conclusions.",
+      "access": {
+        "kind": "wfs",
+        "endpoint": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+        "type_name": "open-data-platform:plm25",
+        "filter_candidates": ["lga_name"],
+        "filter_value": "MAROONDAH",
+        "listing_last_updated_observed": "2026-09-28",
+        "statewide_feature_count_observed": 92487,
+        "statewide_feature_count_observed_at": "2026-09-29T20:44:21Z",
+        "statewide_feature_count_note": "Read once through a web-fetch tool, WFS resultType=hits. Re-verify with fetch_sources.py --hits."
+      },
+      "legal_status": "PUBLIC_LAND_MANAGEMENT_1_25000",
+      "legal_status_note": "Geometry is authoritative at 1:25,000 source scale; no metre-level positional accuracy is stated. The land-manager ATTRIBUTE carries a custodian caveat and is not authoritative.",
+      "custodian_caveat": "DEECA advises that PLM25 land-manager attributes have known issues and should be checked where possible.",
+      "used_for_levels": ["municipality"],
+      "commercial_use": "permitted with attribution",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "id": "plm25_generalised",
+      "name": "Public Land Management (PLM25) Generalised",
+      "custodian": "Department of Energy, Environment and Climate Action (Victoria)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://discover.data.vic.gov.au/dataset/public-land-management-plm25-generalised",
+      "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25) Generalised, used under CC BY 4.0.",
+      "access": {
+        "kind": "wfs",
+        "endpoint": "https://opendata.maps.vic.gov.au/geoserver/wfs",
+        "type_name": "open-data-platform:plmgen",
+        "listing_last_modified_observed": "2026-07-30"
+      },
+      "legal_status": "PUBLIC_LAND_MANAGEMENT_GENERALISED_1_100000",
+      "legal_status_note": "Custodian-generalised for 1:100,000 use, dissolved by management category. Correct for statewide zoom; never used for site- or parcel-level statements.",
+      "used_for_levels": ["victoria"],
+      "commercial_use": "permitted with attribution",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "id": "plm25_eastern_benchmark_20260907",
+      "name": "PLM25 eastern benchmark snapshot (bbox 145.20,-37.80,145.30,-37.73)",
+      "custodian": "Derived by Substriva from DEECA PLM25",
+      "licence": "CC BY 4.0 (inherits PLM25)",
+      "attribution": "© The State of Victoria, Department of Energy, Environment and Climate Action. Public Land Management (PLM25), used under CC BY 4.0.",
+      "access": {
+        "kind": "repo_snapshot",
+        "path": "data/atlas/snapshots/eastern_benchmark_2026-09-07.json",
+        "content_hash": "sha256:4572877b451c6a28fc9dc62e698c55a65fa45747ad57679a0197d5d727d3f47c",
+        "retrieved_at": "2026-09-07T11:32:00+00:00",
+        "source_version_date": "2026-09-03"
+      },
+      "legal_status": "PUBLIC_LAND_MANAGEMENT_1_25000",
+      "legal_status_note": "A deliberately small resolver-test extent. Covers only the north-west corner of Maroondah. Kept as a regression fixture, not as the municipal view.",
+      "used_for_levels": ["municipality_interim"],
+      "commercial_use": "permitted with attribution",
+      "redistribution": "permitted with attribution"
+    }
+  ],
+  "assessed_not_shipped": [
+    {
+      "id": "geoscape_cadastre",
+      "name": "Geoscape Cadastre / Property (national)",
+      "custodian": "Geoscape Australia",
+      "licence": "Commercial licence (not open)",
+      "status": "FUTURE_OPTION_NOT_USED",
+      "note": "A national parcel fabric would speed up site lookup and parcel identity across states. It is licensed, so no Geoscape data is copied, cached or shipped in this candidate. See 02_MAP_SOURCE_REPORT.md section 6."
+    },
+    {
+      "id": "unverified_github_lga_mirrors",
+      "name": "Community GitHub LGA/suburb GeoJSON mirrors",
+      "status": "REJECTED",
+      "note": "Checked on 30 Sep 2026 (anthwri/GeoJson-Data, thomjoy/aus-lga). Neither documents its source edition or licence for the geometry, so neither is used."
+    }
+  ]
+}

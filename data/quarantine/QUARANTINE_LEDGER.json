@@ -1,0 +1,2580 @@
+[
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-001",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-001",
+      "title": "Weed Management",
+      "publisher": "Alpine Shire Council",
+      "url": "https://engage.alpineshire.vic.gov.au/community-hubs/sustainability-hub/weed-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:6923b4bd52216095b7fdc9dfe57b75152bc6e0b2108cd032adef5d1f8c22414b",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-002",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-002",
+      "title": "Nature Strips \u2014 No Spray Register",
+      "publisher": "City of Ballarat",
+      "url": "https://www.ballarat.vic.gov.au/naturestrips",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:b59d4b1e662e1b59f45395b8c0b38c025972045d21f31e7932b56d835fa73cdb",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-003",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-003",
+      "title": "Weed Control",
+      "publisher": "Baw Baw Shire Council",
+      "url": "https://www.bawbawshire.vic.gov.au/Resident-Information/Environment-Recycling-and-Waste/Environmental-Initiatives/Weed-Control",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:d25c6e507afabd35b16fc0374e5bc3f04d672f5c93bd39865f45a5d0f18c6466",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-004",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-004",
+      "title": "Weeds Guide",
+      "publisher": "Benalla Rural City Council",
+      "url": "https://www.benalla.vic.gov.au/community/environment-sustainability/weeds-guide/",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:d89d0b4bb18ec63f3424f4b5d149be0853f819930a6aac81e833c95f4d152367",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-005",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-005",
+      "title": "Weed management",
+      "publisher": "City of Boroondara",
+      "url": "https://www.boroondara.vic.gov.au/services/environment-sustainability-and-climate-action/pests-and-weeds/weed-management",
+      "publication_date": "2022-08-01",
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:f7ffe6dcbaa5f0d6060b32d5c0b42bb10d68a4cd6f657ead256187a42aa37135",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-006",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-006",
+      "title": "Open space, mowing and nature strip maintenance",
+      "publisher": "Brimbank City Council",
+      "url": "https://www.brimbank.vic.gov.au/living-here/our-environment/trees-and-nature-strips-brimbank/open-space-mowing-and-nature-strip-maintenance",
+      "publication_date": "2026-08-31",
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:7aad7940f39099e4e992bd245e19d16a784f4929610a703a0cd7258f5c182885",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-007",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-007",
+      "title": "Weed management",
+      "publisher": "Cardinia Shire Council",
+      "url": "https://www.cardinia.vic.gov.au/services/environment-and-trees/weed-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:2eb0dfd0dfad262e6895b97b75ca96250d4dad437ec9790e75be2cec71ce196a",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-008",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-008",
+      "title": "Free mulch",
+      "publisher": "Glen Eira City Council",
+      "url": "https://www.gleneira.vic.gov.au/services/environmental-sustainability/garden-sustainably-and-grow-food/free-mulch",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:00ee2560b8acb93dcd3603a119b26bc925b768c32e47d965da258e1575ef2366",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-009",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-009",
+      "title": "Weeds and Pest Animals",
+      "publisher": "Golden Plains Shire Council",
+      "url": "https://www.goldenplains.vic.gov.au/community/environment-and-sustainability/weeds-and-pest-animals",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:56516e1b99f08a2b5d64d82cdbcb72c9fd3cc531791a017eae7e9ae8dcde3d17",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-010",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-010",
+      "title": "Preparatory work \u2014 landscape standards",
+      "publisher": "City of Greater Geelong",
+      "url": "https://www.geelongcity.vic.gov.au/services/building-planning-and-development/statutory-planning/planning-information/landscape-standards-manual/preparatory-work",
+      "publication_date": "2026-05-01",
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:8c3a40bcb656018a1c0a68b98355bba3205c27f4d3a321bdd91dce69e3c4115a",
+      "source_type": "policy_document",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-011",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-011",
+      "title": "Weeds",
+      "publisher": "Greater Shepparton City Council",
+      "url": "https://greatershepparton.com.au.greatershepparton.net.au/animals-environment-and-waste/environment/biodiversity/weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:d7652227b48e4be3a2f216adf5560aa28eac07bd66dc5aa8ce4476f34a3ad354",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-012",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-012",
+      "title": "Natural environment and biodiversity",
+      "publisher": "Hepburn Shire Council",
+      "url": "https://www.hepburn.vic.gov.au/Residents/Sustainable-Hepburn/Natural-environment-and-biodiversity",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:ee025cf28fbd36cd1c807ef4e1be83c24c7f9b920438af39e4a72c21c3f68993",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-013",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-013",
+      "title": "Mass Planting Sites",
+      "publisher": "Hobsons Bay City Council",
+      "url": "https://www.hobsonsbay.vic.gov.au/Services/Trees-and-nature-strips/Trees-and-city-planning/Mass-Planting-Sites",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:736d35b5fd15327bda784cd0e4f756d0a62f853a07843dcf34613075d92a6012",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-014",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-014",
+      "title": "Grass and weed maintenance",
+      "publisher": "Hume City Council",
+      "url": "https://www.hume.vic.gov.au/Things-to-do/Leisure-and-Open-Space/Parks-and-Open-Space/Grass-and-weed-maintenance",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:8af2e3fc77e5549365b6d87b202f0e32e558763b1582e2e17006fb571c069e84",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-015",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-015",
+      "title": "Weeds",
+      "publisher": "Indigo Shire Council",
+      "url": "https://www.indigoshire.vic.gov.au/Residents/Environment-and-Sustainability/Protecting-Our-Environment/Weeds-and-pest-animals/Weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:74b4d7a8f8fa98d71c63407499e8dc8ceb67e0cee90c6f5fc377d0b5304e4a97",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-016",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-016",
+      "title": "Managing our natural resources",
+      "publisher": "City of Kingston",
+      "url": "https://www.kingston.vic.gov.au/environment/sustainability/managing-our-natural-resources",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:c273eca893d7df78a7ad31956f16af3d3ac6e33d461d621eb95745ed5cfd9424",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-017",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-017",
+      "title": "Managing our open spaces",
+      "publisher": "Maribyrnong City Council",
+      "url": "https://www.maribyrnong.vic.gov.au/Community/Parks-sport-and-leisure/Managing-our-open-spaces",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:9f3ea4b4cfb5d57cc806c38045a27ca267d8cbc48a55b95e03e712e2c41df907",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-018",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-018",
+      "title": "Environmental weeds",
+      "publisher": "Maroondah City Council",
+      "url": "https://www.maroondah.vic.gov.au/Residents-property/Trees-vegetation-and-weeds/Environmental-weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:8b1adf0cba689f471c93cfa0783350fe9b30b1983a080dcecab1dcb031c78cc5",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-019",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-019",
+      "title": "Weed control",
+      "publisher": "Merri-bek City Council",
+      "url": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/environment/weed-control/",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:41550d6667210dfa56170015d2f344b2e4cc5f5afa1634a1bc0eb3cf33979db2",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-020",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-020",
+      "title": "Managing Weeds and Rabbits",
+      "publisher": "Mildura Rural City Council",
+      "url": "https://www.mildura.vic.gov.au/Services/Environmental-Sustainability/Managing-Weeds-and-Rabbits",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:3f421ec7dd413203c6ab8fe14210ea587b0e98141d7375fd938c4847b2e7f6a4",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-021",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-021",
+      "title": "Weeds",
+      "publisher": "City of Monash",
+      "url": "https://www.monash.vic.gov.au/Waste-Sustainability/Living-Sustainably/Creating-Sustainable-Garden/Weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:d9316e3c52435e19ae2c8fdac38ecd6ef96cb7a3514e269fcbb5f328f59e20de",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-022",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-022",
+      "title": "Noxious weed control",
+      "publisher": "Moorabool Shire Council",
+      "url": "https://www.moorabool.vic.gov.au/Waste-and-environment/Environment-and-sustainability/Noxious-weed-control",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:dfbd7cfb46502260363fdf920598c4e69f2e2690d3a9e581cbbfa0297847c67c",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-023",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-023",
+      "title": "Environmental and noxious weeds",
+      "publisher": "Mornington Peninsula Shire",
+      "url": "https://www.mornpen.vic.gov.au/Services/Environment/Natural-environment-and-biodiversity/Environmental-and-noxious-weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:b294531f5401f3393fa606fe01a2d057991944df16e9031f3d57f5cb1d7cdd96",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-024",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-024",
+      "title": "Weed management",
+      "publisher": "Mount Alexander Shire Council",
+      "url": "https://www.mountalexander.vic.gov.au/Community-and-Wellbeing/Environment-and-climate/Weed-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:3743fadc11694b1af9ed9b9053b8f75f7a84c09ac4d5f16293244ff9bd09b758",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-025",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-025",
+      "title": "Roadside Weeds and Pests Program Control Plan 2023-2026",
+      "publisher": "Moyne Shire Council",
+      "url": "https://www.moyne.vic.gov.au/Your-council/Publications/Documents-plans-strategies-and-reports/Roadside-Weeds-and-Pests-Program-Control-Plan-2023-2026",
+      "publication_date": "2023-07-01",
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:d1e5e0d2256b931af93c38803ab66f7bbfac674f8968f7290c370703612aef27",
+      "source_type": "policy_document",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-026",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-026",
+      "title": "Routine maintenance for trees and parks",
+      "publisher": "City of Port Phillip",
+      "url": "https://www.portphillip.vic.gov.au/council-services/trees-parks-and-nature-strips/routine-maintenance-trees-and-parks",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:277a6f3de86449b9185199ca50fac6e2790c492432622dd9c3610b3bb50c6b42",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-027",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-027",
+      "title": "Learn more about Weed Management Plans",
+      "publisher": "South Gippsland Shire Council",
+      "url": "https://www.southgippsland.vic.gov.au/news/article/445/learn_more_about_weed_management_plans",
+      "publication_date": "2026-08-11",
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:fb221a4c2f001e97cb618b4e3f9913b52c2c0a35afaf01827189ec799ebdf15f",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-028",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-028",
+      "title": "Controlling weeds",
+      "publisher": "City of Stonnington",
+      "url": "https://www.stonnington.vic.gov.au/Services/Trees-and-nature-strips/Controlling-weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:3e4ec6e5a52534349704ffcc8bc93a40e41bd825306730d72f17307feb82ee1d",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-029",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-029",
+      "title": "Weed management in public open space",
+      "publisher": "Surf Coast Shire Council",
+      "url": "https://www.surfcoast.vic.gov.au/Community/Recreation-and-leisure/Weed-management-in-public-open-space",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:332a27e8420bab12f80845b6544809bac9440e0e57a1d3cd9895a79fc919209e",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-030",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-030",
+      "title": "Weeds",
+      "publisher": "Swan Hill Rural City Council",
+      "url": "https://www.swanhill.vic.gov.au/Services/Environment/Weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:4ab2d74295d98b8aad3464e2d665ab61ae360f459f7ad28dee8f36526f143c0c",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-031",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-031",
+      "title": "Pest and weed management",
+      "publisher": "West Wimmera Shire Council",
+      "url": "https://www.westwimmera.vic.gov.au/Residents/Environment/Pest-and-weed-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:da5c2e049b036ca9381086ea1642ab191b6b50af4847d7c48d34a1b2c9c3a3f0",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-032",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-032",
+      "title": "Weeds and pest plants",
+      "publisher": "City of Whittlesea",
+      "url": "https://www.whittlesea.vic.gov.au/Environment/Rural-land-management/Weeds-and-pest-plants",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:72624e034777d502d35bfa5077db119f75fd0baff24551590764385734ea0abc",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-033",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-033",
+      "title": "Weed Management",
+      "publisher": "Wyndham City Council",
+      "url": "https://www.wyndham.vic.gov.au/services/environment-and-sustainability/natural-environment/weed-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:73630737e1856a19d5824c84d69e26234a212ab33915df8f2228dabc1652ea87",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-034",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-034",
+      "title": "Weed control in Yarra",
+      "publisher": "Yarra City Council",
+      "url": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/weed-control-yarra",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:3ff5170a780ad5899436c5f48e4702884177378a51e4851a65f7e0f128e99952",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-035",
+    "reason": "retrieved_at=2026-09-06T08:30:00Z is shared by 35 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-035",
+      "title": "How we manage weeds on public land",
+      "publisher": "Yarra Ranges Council",
+      "url": "https://www.yarraranges.vic.gov.au/Our-services/Trees-and-vegetation/Weeds/How-we-manage-weeds-on-public-land",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:30:00Z",
+      "content_hash": "sha256:c34e04e8df2a233b3c26822c167ec2ab0f853b4430b9eb86274455c46acd57c2",
+      "source_type": "council_publication",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-036",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-036",
+      "title": "Weed Control",
+      "publisher": "Colac Otway Council",
+      "url": "https://www.colacotway.vic.gov.au/Environment-Sustainability/Weed-management/Weed-Control",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "82ccbb398acfc3806838a889f750e0c0e81059ba46070324ddca46c999d13e94",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-037",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-037",
+      "title": "Identify and remove weeds",
+      "publisher": "Casey Council",
+      "url": "https://www.casey.vic.gov.au/identify-remove-weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "ac6d90c20dd3015fe83283e6c3874e2b2c73ff120d21ab82980212cc15b95443",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-038",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-038",
+      "title": "Council calls landowners to join war on ragwort",
+      "publisher": "Corangamite Council",
+      "url": "https://www.corangamite.vic.gov.au/Council/News-and-Media/Latest-News/Council-calls-landowners-to-join-war-on-ragwort",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "0930894b2e9f72a81e84908ca5c78a362dd957545bed6351063f330f16596969",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-039",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-039",
+      "title": "Roadside Weeds and Pest Animal Control",
+      "publisher": "Glenelg Council",
+      "url": "https://www.glenelg.vic.gov.au/Our-Community/Environment/Pest-Plants-and-Animals/Roadside-Weeds-and-Pest-Animal-Control",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "bc848c2c223044556dee7983cf0d7a3999fab96bf70fa9b331539d6e9450ea3e",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-040",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-040",
+      "title": "Council acts on weed control following community feedback",
+      "publisher": "Frankston Council",
+      "url": "https://www.frankston.vic.gov.au/Council/News-and-media/Latest-News/Media-Releases-2021/Council-acts-on-weed-control-following-community-feedback",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "ace1ad4dba172674cd8a92b7010446946d72287c0ad8a5da79185d63d1b32b15",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-041",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-041",
+      "title": "Maintenance and Open Spaces",
+      "publisher": "Central Goldfields Council",
+      "url": "https://www.centralgoldfields.vic.gov.au/Your-services/Places-and-facilities/Cleaning-and-maintenance/Maintenance-and-Open-Spaces",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "23d1f94dc209218d990748b721b1d8f1ecf0bac11a0011e20b0916af14a9c493",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-042",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-042",
+      "title": "Council weed management program",
+      "publisher": "Macedon Ranges Council",
+      "url": "https://www.mrsc.vic.gov.au/Live-Work/Environment/Weeds-and-pest-animals/Council-weed-management-program",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "d0ae1ffc62745be973e1e23134a38e487ac61397f08758d47085c09d1b2f73a9",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-043",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-043",
+      "title": "Trees, Vegetation and Weeds",
+      "publisher": "Murrindindi Council",
+      "url": "https://www.murrindindi.vic.gov.au/Community/Environment/Trees-Vegetation-and-Weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "79c125bc569d695f90d67dc7be04a3d60a01888aecb2691a35e32cb9818c618f",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-044",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-044",
+      "title": "Weeds",
+      "publisher": "Mansfield Council",
+      "url": "https://www.mansfield.vic.gov.au/community/environment-sustainability/weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "fa8ea99b28bdbd0529971a4e4ec9044b1dff0fc6ad6fb403a8bb6ec91ec0783d",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-045",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-045",
+      "title": "Weeds and pest animals",
+      "publisher": "Melton Council",
+      "url": "https://www.melton.vic.gov.au/Services/Environment-and-sustainability/Taking-care-of-the-land/Weeds-and-pest-animals",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "7bbd954a88fb517528b4c3919acde070d1ffacee4fe71112cc7ecbeb9a7df769",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-046",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-046",
+      "title": "Weeds and Invasive Animals",
+      "publisher": "Latrobe Council",
+      "url": "https://www.latrobe.vic.gov.au/Home/Sustainability_and_Environment/Weeds_and_Pests",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "35d23386f1b1cf116214bcf53de0502676cab612a47279aaffce63aa9c95c5b2",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-047",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-047",
+      "title": "Stop bindii before it seeds",
+      "publisher": "Horsham Council",
+      "url": "https://www.hrcc.vic.gov.au/Our-Council/News-and-Media/Latest-News/Stop-bindii-before-it-seeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "d62e4e9452a1796fe6720b68eda410e051f423212a950868c3d29a743d22f615",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-048",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-048",
+      "title": "Roadside Weed & Pest Animal Control Management Plan 2020-2027",
+      "publisher": "Moira Council",
+      "url": "https://www.moira.vic.gov.au/Our-Council/Our-plans-and-strategies/Our-other-plans-and-strategies/Roadside-Weed-Pest-Animal-Control-Management-Plan-2020-2027",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "9ac3971f985a9e8274f281e9e53ed47638007ac060f7bba58260c10e975a34ad",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-049",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-049",
+      "title": "Landowner responsibilities",
+      "publisher": "Loddon Council",
+      "url": "https://www.loddon.vic.gov.au/For-residents/Environment/Landowner-responsibilities",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "6c20e43ceef0a8348db7d837a1e77abe270ddc053a417cb4a58519ae8ee6a174",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-050",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-050",
+      "title": "Weeds",
+      "publisher": "Nillumbik Council",
+      "url": "https://www.nillumbik.vic.gov.au/Explore/Environment/Natural-environment/Plants-and-trees/Weeds",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "453cd029b31f42e18b90b6c6be9a5cf5377bda3effd10d68231cfb1f41931cc6",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-051",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-051",
+      "title": "Weeds and Pests",
+      "publisher": "Pyrenees Council",
+      "url": "https://www.pyrenees.vic.gov.au/Residents/Environment-and-Sustainability/Weeds-and-Pests",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "d87a684c1104407f9c309d4bf35a4b118f3a8c0d00b5217be25b619d24257a46",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-052",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-052",
+      "title": "Pest and Weed Control",
+      "publisher": "Southern Grampians Council",
+      "url": "https://www.sthgrampians.vic.gov.au/Our-Services/Environment/Pest-and-Weed-Control",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "b1d3dbaeccffab473e81e8675805868612fd09bb9eb6eb5551ba73af4628f2ec",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-053",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-053",
+      "title": "Environmental and Noxious Weeds of Whitehorse",
+      "publisher": "Whitehorse Council",
+      "url": "https://www.whitehorse.vic.gov.au/residents-and-community/trees-and-environment/trees-and-gardens/environmental-and-noxious-weeds-whitehorse",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "5cd8f00608958d7bdf71fdc15ea55ae041d353195610a3ff954f066ff7dc1bc9",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-054",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-054",
+      "title": "Roadside weed and fire management",
+      "publisher": "Towong Council",
+      "url": "https://www.towong.vic.gov.au/2-residents/environment-and-wildlife/roadside-management",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "d747b9a2cfa0552a89a23837065e75eeb6652de495dc0c4d3ea89afdd9bc15e8",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "source",
+    "id": "src-web-055",
+    "reason": "retrieved_at=2026-09-06T08:55:00Z is shared by 20 sources; a real fetch cannot produce identical timestamps, so this retrieval time was assigned in bulk and the content hash beside it has no dated baseline",
+    "record": {
+      "id": "src-web-055",
+      "title": "Other Plans, Strategies and Publications",
+      "publisher": "Yarriambiack Council",
+      "url": "https://www.yarriambiack.vic.gov.au/Your-Council/Policies-and-Publications/Other-Plans-Strategies-and-Publications",
+      "publication_date": null,
+      "retrieved_at": "2026-09-06T08:55:00Z",
+      "content_hash": "f938310284f5d8edc30482c50cc36cc2680b8540e82095000ddefd81fc803e44",
+      "source_type": "OFFICIAL_COUNCIL_WEB",
+      "archived_reference": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-001",
+    "reason": "cites quarantined source(s) src-web-001; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-001",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-alpine",
+      "place_id": null,
+      "source_ids": [
+        "src-web-001"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-002",
+    "reason": "cites quarantined source(s) src-web-002; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-002",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-ballarat",
+      "place_id": null,
+      "source_ids": [
+        "src-web-002"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-003",
+    "reason": "cites quarantined source(s) src-web-003; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-003",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-baw-baw",
+      "place_id": null,
+      "source_ids": [
+        "src-web-003"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-004",
+    "reason": "cites quarantined source(s) src-web-004; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-004",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-benalla",
+      "place_id": null,
+      "source_ids": [
+        "src-web-004"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-005",
+    "reason": "cites quarantined source(s) src-web-005; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-005",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-boroondara",
+      "place_id": null,
+      "source_ids": [
+        "src-web-005"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-006",
+    "reason": "cites quarantined source(s) src-web-006; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-006",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-brimbank",
+      "place_id": null,
+      "source_ids": [
+        "src-web-006"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-007",
+    "reason": "cites quarantined source(s) src-web-007; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-007",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-cardinia",
+      "place_id": null,
+      "source_ids": [
+        "src-web-007"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-008",
+    "reason": "cites quarantined source(s) src-web-008; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-008",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-glen-eira",
+      "place_id": null,
+      "source_ids": [
+        "src-web-008"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-009",
+    "reason": "cites quarantined source(s) src-web-009; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-009",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-golden-plains",
+      "place_id": null,
+      "source_ids": [
+        "src-web-009"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-010",
+    "reason": "cites quarantined source(s) src-web-010; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-010",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-greater-geelong",
+      "place_id": null,
+      "source_ids": [
+        "src-web-010"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-011",
+    "reason": "cites quarantined source(s) src-web-011; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-011",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-greater-shepparton",
+      "place_id": null,
+      "source_ids": [
+        "src-web-011"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-012",
+    "reason": "cites quarantined source(s) src-web-012; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-012",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-hepburn",
+      "place_id": null,
+      "source_ids": [
+        "src-web-012"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-013",
+    "reason": "cites quarantined source(s) src-web-013; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-013",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-hobsons-bay",
+      "place_id": null,
+      "source_ids": [
+        "src-web-013"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-014",
+    "reason": "cites quarantined source(s) src-web-014; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-014",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-hume",
+      "place_id": null,
+      "source_ids": [
+        "src-web-014"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-015",
+    "reason": "cites quarantined source(s) src-web-015; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-015",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-indigo",
+      "place_id": null,
+      "source_ids": [
+        "src-web-015"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-016",
+    "reason": "cites quarantined source(s) src-web-016; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-016",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-kingston",
+      "place_id": null,
+      "source_ids": [
+        "src-web-016"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-017",
+    "reason": "cites quarantined source(s) src-web-017; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-017",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-maribyrnong",
+      "place_id": null,
+      "source_ids": [
+        "src-web-017"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-018",
+    "reason": "cites quarantined source(s) src-web-018; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-018",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-maroondah",
+      "place_id": null,
+      "source_ids": [
+        "src-web-018"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-019",
+    "reason": "cites quarantined source(s) src-web-019; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-019",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-merri-bek",
+      "place_id": null,
+      "source_ids": [
+        "src-web-019"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-020",
+    "reason": "cites quarantined source(s) src-web-020; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-020",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-mildura",
+      "place_id": null,
+      "source_ids": [
+        "src-web-020"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-021",
+    "reason": "cites quarantined source(s) src-web-021; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-021",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-monash",
+      "place_id": null,
+      "source_ids": [
+        "src-web-021"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-022",
+    "reason": "cites quarantined source(s) src-web-022; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-022",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-moorabool",
+      "place_id": null,
+      "source_ids": [
+        "src-web-022"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-023",
+    "reason": "cites quarantined source(s) src-web-023; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-023",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-mornington-peninsula",
+      "place_id": null,
+      "source_ids": [
+        "src-web-023"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-024",
+    "reason": "cites quarantined source(s) src-web-024; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-024",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-mount-alexander",
+      "place_id": null,
+      "source_ids": [
+        "src-web-024"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-025",
+    "reason": "cites quarantined source(s) src-web-025; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-025",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-moyne",
+      "place_id": null,
+      "source_ids": [
+        "src-web-025"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-026",
+    "reason": "cites quarantined source(s) src-web-026; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-026",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-port-phillip",
+      "place_id": null,
+      "source_ids": [
+        "src-web-026"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-027",
+    "reason": "cites quarantined source(s) src-web-027; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-027",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-south-gippsland",
+      "place_id": null,
+      "source_ids": [
+        "src-web-027"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-028",
+    "reason": "cites quarantined source(s) src-web-028; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-028",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-stonnington",
+      "place_id": null,
+      "source_ids": [
+        "src-web-028"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-029",
+    "reason": "cites quarantined source(s) src-web-029; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-029",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-surf-coast",
+      "place_id": null,
+      "source_ids": [
+        "src-web-029"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-030",
+    "reason": "cites quarantined source(s) src-web-030; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-030",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-swan-hill",
+      "place_id": null,
+      "source_ids": [
+        "src-web-030"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-031",
+    "reason": "cites quarantined source(s) src-web-031; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-031",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-west-wimmera",
+      "place_id": null,
+      "source_ids": [
+        "src-web-031"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-032",
+    "reason": "cites quarantined source(s) src-web-032; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-032",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-whittlesea",
+      "place_id": null,
+      "source_ids": [
+        "src-web-032"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-033",
+    "reason": "cites quarantined source(s) src-web-033; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-033",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-wyndham",
+      "place_id": null,
+      "source_ids": [
+        "src-web-033"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-034",
+    "reason": "cites quarantined source(s) src-web-034; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-034",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-yarra",
+      "place_id": null,
+      "source_ids": [
+        "src-web-034"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "cand-web-035",
+    "reason": "cites quarantined source(s) src-web-035; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "cand-web-035",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:30:00Z",
+      "manager_id": "vic-yarra-ranges",
+      "place_id": null,
+      "source_ids": [
+        "src-web-035"
+      ],
+      "proposed_claim": "",
+      "claim_type": "",
+      "known": [],
+      "unknown": [],
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": "Authoritative public source surfaced in statewide discovery pass; requires human claim review before publication."
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-036",
+    "reason": "cites quarantined source(s) src-web-036; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-036",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-colac-otway",
+      "place_id": null,
+      "source_ids": [
+        "src-web-036"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weed Control.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council weed-control program page; program schedule and treatment methods.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-037",
+    "reason": "cites quarantined source(s) src-web-037; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-037",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-casey",
+      "place_id": null,
+      "source_ids": [
+        "src-web-037"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Identify and remove weeds.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council weed guidance and public-space weed reporting page.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-038",
+    "reason": "cites quarantined source(s) src-web-038; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-038",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-corangamite",
+      "place_id": null,
+      "source_ids": [
+        "src-web-038"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Council calls landowners to join war on ragwort.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council roadside weed-program source; dated program and treatment context.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-039",
+    "reason": "cites quarantined source(s) src-web-039; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-039",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-glenelg",
+      "place_id": null,
+      "source_ids": [
+        "src-web-039"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Roadside Weeds and Pest Animal Control.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council roadside weeds and pest-control program page.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-040",
+    "reason": "cites quarantined source(s) src-web-040; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-040",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-frankston",
+      "place_id": null,
+      "source_ids": [
+        "src-web-040"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Council acts on weed control following community feedback.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Historical official council source describing weed-control approach and restrictions.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-041",
+    "reason": "cites quarantined source(s) src-web-041; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-041",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-central-goldfields",
+      "place_id": null,
+      "source_ids": [
+        "src-web-041"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Maintenance and Open Spaces.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council open-space maintenance page identifying weed management and roadside spraying duties.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-042",
+    "reason": "cites quarantined source(s) src-web-042; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-042",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-macedon-ranges",
+      "place_id": null,
+      "source_ids": [
+        "src-web-042"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Council weed management program.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council weed-management program page for roadsides and reserves.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-043",
+    "reason": "cites quarantined source(s) src-web-043; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-043",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-murrindindi",
+      "place_id": null,
+      "source_ids": [
+        "src-web-043"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Trees, Vegetation and Weeds.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council vegetation and weeds hub, including reserve and roadside management.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-044",
+    "reason": "cites quarantined source(s) src-web-044; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-044",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-mansfield",
+      "place_id": null,
+      "source_ids": [
+        "src-web-044"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weeds.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council weeds page with roadside weed program material.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-045",
+    "reason": "cites quarantined source(s) src-web-045; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-045",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-melton",
+      "place_id": null,
+      "source_ids": [
+        "src-web-045"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weeds and pest animals.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council weeds and pest animals information.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-046",
+    "reason": "cites quarantined source(s) src-web-046; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-046",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-latrobe",
+      "place_id": null,
+      "source_ids": [
+        "src-web-046"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weeds and Invasive Animals.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council weeds and invasive animals page, including Council-managed roadside reporting.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-047",
+    "reason": "cites quarantined source(s) src-web-047; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-047",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-horsham",
+      "place_id": null,
+      "source_ids": [
+        "src-web-047"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Stop bindii before it seeds.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Official dated council source on targeted weed treatment in reserves, paths and open space.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-048",
+    "reason": "cites quarantined source(s) src-web-048; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-048",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-moira",
+      "place_id": null,
+      "source_ids": [
+        "src-web-048"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Roadside Weed & Pest Animal Control Management Plan 2020-2027.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Official council roadside weed and pest-control management plan.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-049",
+    "reason": "cites quarantined source(s) src-web-049; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-049",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-loddon",
+      "place_id": null,
+      "source_ids": [
+        "src-web-049"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Landowner responsibilities.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council page describing annual roadside weed-control program and treatment context.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-050",
+    "reason": "cites quarantined source(s) src-web-050; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-050",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-nillumbik",
+      "place_id": null,
+      "source_ids": [
+        "src-web-050"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weeds.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council weeds information and responsibility guidance.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-051",
+    "reason": "cites quarantined source(s) src-web-051; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-051",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-pyrenees",
+      "place_id": null,
+      "source_ids": [
+        "src-web-051"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Weeds and Pests.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council weeds and pests page, including local road-reserve responsibilities.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-052",
+    "reason": "cites quarantined source(s) src-web-052; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-052",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-southern-grampians",
+      "place_id": null,
+      "source_ids": [
+        "src-web-052"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Pest and Weed Control.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Current council pest and weed-control page for Council-managed land.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-053",
+    "reason": "cites quarantined source(s) src-web-053; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-053",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-whitehorse",
+      "place_id": null,
+      "source_ids": [
+        "src-web-053"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Environmental and Noxious Weeds of Whitehorse.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council weed page describing multiple control methods including herbicide and non-chemical methods.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-054",
+    "reason": "cites quarantined source(s) src-web-054; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-054",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-towong",
+      "place_id": null,
+      "source_ids": [
+        "src-web-054"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Roadside weed and fire management.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Council roadside management page describing spraying and weed-control planning.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "candidate",
+    "id": "candidate-src-web-055",
+    "reason": "cites quarantined source(s) src-web-055; a candidate cannot inherit trust from provenance that was withdrawn",
+    "record": {
+      "id": "candidate-src-web-055",
+      "stage": "CANDIDATE_SOURCE",
+      "proposed_by": "MODEL",
+      "proposed_at": "2026-09-06T08:55:00Z",
+      "manager_id": "vic-yarriambiack",
+      "place_id": null,
+      "source_ids": [
+        "src-web-055"
+      ],
+      "proposed_claim": "Official source located for reviewer assessment: Other Plans, Strategies and Publications.",
+      "claim_type": "SOURCE_DISCOVERY",
+      "known": "Official council publications index listing roadside weed and rabbit control plan.",
+      "unknown": "The exact claims, scope, dates, treatment locations and currentness must be read and verified by a named reviewer before publication.",
+      "reviewer_id": null,
+      "reviewed_at": null,
+      "review_note": null
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "change_event",
+    "id": "chg-20260906-sources",
+    "reason": "announces SOURCE_VERIFIED while no candidate carries a reviewer_id; finding a source is not verifying it, and this event would tell the public a person checked something no person has checked",
+    "record": {
+      "id": "chg-20260906-sources",
+      "kind": "SOURCE_VERIFIED",
+      "at": "2026-09-06T08:30:00Z",
+      "subject": "Public-source discovery pass",
+      "detail": "35 authoritative council publications were captured as sourced discovery results for follow-up review.",
+      "href": "/councils"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "change_event",
+    "id": "change-20260906-source-deepening",
+    "reason": "announces SOURCE_VERIFIED while no candidate carries a reviewer_id; finding a source is not verifying it, and this event would tell the public a person checked something no person has checked",
+    "record": {
+      "id": "change-20260906-source-deepening",
+      "at": "2026-09-06T08:55:00Z",
+      "detail": "55 of 79 councils now have at least one authoritative council source staged for reviewer assessment; 24 remain broad-search no-result, which is not evidence of no activity.",
+      "kind": "SOURCE_VERIFIED",
+      "subject": "Public-source discovery pass",
+      "href": "/councils"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-travs-trees",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-travs-trees",
+      "supplier_name": "Trav's Tree Services",
+      "supplier_type": "arborist",
+      "base_postcode": "3072",
+      "service_postcodes": [
+        "3000-3207"
+      ],
+      "service_area": null,
+      "cost_state": "FREE_IF_ON_ROUTE",
+      "typical_load_m3": 11,
+      "delivery_mode": "DELIVERY",
+      "access_constraints": [
+        "Delivery depends on an arborist crew working nearby and needing to empty the truck.",
+        "Receiving site must be suitable for a truck drop."
+      ],
+      "material_description": "Fresh arborist tree mulch; mix may vary by tree job and can include hardwood, leaves and stringy material.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://www.travstrees.com.au/mulch-delivery",
+      "source_title": "Free Mulch Delivery Melbourne | Mulch Delivered To You",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://www.travstrees.com.au/mulch-delivery"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-mulchspot",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-mulchspot",
+      "supplier_name": "MulchSpot",
+      "supplier_type": "chip_matching_network",
+      "base_postcode": "3000",
+      "service_postcodes": [
+        "3000-3999"
+      ],
+      "service_area": null,
+      "cost_state": "FREE_IF_ON_ROUTE",
+      "typical_load_m3": 10,
+      "delivery_mode": "DELIVERY",
+      "access_constraints": [
+        "Standby service; delivery is not guaranteed.",
+        "Loads commonly vary from about 5\u201315 m\u00b3 and the receiver is responsible for excess."
+      ],
+      "material_description": "Fresh tree mulch / wood chips supplied by participating arborists; load composition varies.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://mulchspot.com.au/",
+      "source_title": "Free Tree Mulch Delivery | Match with Local Arborists | MulchSpot",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://mulchspot.com.au/"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-glen-eira",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-glen-eira",
+      "supplier_name": "Glen Eira City Council",
+      "supplier_type": "council_program",
+      "base_postcode": "3165",
+      "service_postcodes": [
+        "3165"
+      ],
+      "service_area": null,
+      "cost_state": "PICKUP_FREE",
+      "typical_load_m3": null,
+      "delivery_mode": "PICKUP",
+      "access_constraints": [
+        "Self-collection at Glen Huntly Park.",
+        "Supply varies and is not guaranteed."
+      ],
+      "material_description": "Untreated mulch, usually from shredded tree prunings and sometimes other sources.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://www.gleneira.vic.gov.au/services/environmental-sustainability/garden-sustainably-and-grow-food/free-mulch",
+      "source_title": "Free mulch - Glen Eira City Council",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://www.gleneira.vic.gov.au/services/environmental-sustainability/garden-sustainably-and-grow-food/free-mulch"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-swan-hill",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-swan-hill",
+      "supplier_name": "Swan Hill Rural City Council",
+      "supplier_type": "council_program",
+      "base_postcode": "3585",
+      "service_postcodes": [
+        "3585"
+      ],
+      "service_area": null,
+      "cost_state": "PICKUP_FREE",
+      "typical_load_m3": null,
+      "delivery_mode": "PICKUP",
+      "access_constraints": [
+        "Organic mulch is sourced from the Swan Hill Landfill.",
+        "Check current facility conditions before travel."
+      ],
+      "material_description": "Organic mulch available for nature-strip projects from the Swan Hill Landfill.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://www.swanhill.vic.gov.au/Services/Environment/Waterwise-naturestrip",
+      "source_title": "Waterwise naturestrip | Swan Hill Rural City Council",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://www.swanhill.vic.gov.au/Services/Environment/Waterwise-naturestrip"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-macedon-ranges",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-macedon-ranges",
+      "supplier_name": "Macedon Ranges Shire Council",
+      "supplier_type": "council_program",
+      "base_postcode": "3444",
+      "service_postcodes": [
+        "3444",
+        "3437",
+        "3438",
+        "3440",
+        "3441",
+        "3442",
+        "3446",
+        "3447",
+        "3448",
+        "3458"
+      ],
+      "service_area": null,
+      "cost_state": "PICKUP_FREE",
+      "typical_load_m3": null,
+      "delivery_mode": "PICKUP",
+      "access_constraints": [
+        "Resident self-serve mulch is listed as free in Council's 2025/26 recovery-facility fees.",
+        "Current site availability should be checked before travel."
+      ],
+      "material_description": "Council recovery-facility mulch; exact material and availability vary by site.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://www.mrsc.vic.gov.au/files/assets/public/v/2/live-amp-work/bins-rubbish-amp-recycling/rrf-fees-and-hours-2025-2026.docx",
+      "source_title": "Macedon Ranges Shire Council RRF Fees & Charges 2025/26",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://www.mrsc.vic.gov.au/"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-melbourne-garden-supply",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-melbourne-garden-supply",
+      "supplier_name": "Melbourne Garden Supply Co",
+      "supplier_type": "commercial_supplier",
+      "base_postcode": "3018",
+      "service_postcodes": [
+        "3000-3999"
+      ],
+      "service_area": null,
+      "cost_state": "PAID",
+      "typical_load_m3": null,
+      "delivery_mode": "DELIVERY",
+      "access_constraints": [
+        "Delivery price varies by delivery zone/postcode."
+      ],
+      "material_description": "Commercial soil, mulch, sand and aggregate delivery across a published broad Victorian postcode network.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://melbgardensupplyco.com.au/blogs/news/where-we-deliver-melbourne-delivery-zones",
+      "source_title": "Where We Deliver | Melbourne Garden Supply Co Delivery Zones",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://melbgardensupplyco.com.au/"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-mulch-delivered",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-mulch-delivered",
+      "supplier_name": "Mulch Delivered",
+      "supplier_type": "commercial_supplier",
+      "base_postcode": "3000",
+      "service_postcodes": [
+        "3000-3999"
+      ],
+      "service_area": null,
+      "cost_state": "PAID",
+      "typical_load_m3": 8,
+      "delivery_mode": "DELIVERY",
+      "access_constraints": [
+        "Commercial delivery terms and pricing apply."
+      ],
+      "material_description": "Commercial-grade bush mulch with published Melbourne delivery coverage and fixed-load pricing.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://mulchdelivered.com.au/",
+      "source_title": "Mulch Delivered | Premium Landscape Mulch",
+      "last_verified": "2026-09-06T08:30:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://mulchdelivered.com.au/"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-yarra-clifton-hill",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-yarra-clifton-hill",
+      "supplier_name": "Yarra City Council \u2014 Clifton Hill Recycling Centre",
+      "supplier_type": "council",
+      "base_postcode": "3068",
+      "service_postcodes": [
+        "3068"
+      ],
+      "service_area": null,
+      "cost_state": "PICKUP_FREE",
+      "typical_load_m3": null,
+      "delivery_mode": "PICKUP",
+      "access_constraints": [
+        "Free mulch is for eligible Yarra residents and availability can vary; check the current council page before travel.",
+        "Self-collection requirements apply."
+      ],
+      "material_description": "Council-provided mulch available from the Clifton Hill recycling facility, subject to current availability and eligibility.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/recycling-and-rubbish/recycling-drop-centres",
+      "source_title": "Recycling drop centres",
+      "last_verified": "2026-09-06T08:55:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/recycling-and-rubbish/recycling-drop-centres"
+    }
+  },
+  {
+    "quarantined_at": "2026-09-06T11:36:51+00:00",
+    "kind": "woodchip_offer",
+    "id": "chip-moonee-valley-transfer-station",
+    "reason": "supplier and claimed service not independently re-confirmed against a retrievable page during the provenance reset",
+    "record": {
+      "id": "chip-moonee-valley-transfer-station",
+      "supplier_name": "Moonee Valley City Council \u2014 Transfer Station",
+      "supplier_type": "council",
+      "base_postcode": "3040",
+      "service_postcodes": [
+        "3040"
+      ],
+      "service_area": null,
+      "cost_state": "PICKUP_FREE",
+      "typical_load_m3": null,
+      "delivery_mode": "PICKUP",
+      "access_constraints": [
+        "Free mulch is for Moonee Valley residents; proof of residency and current opening/availability conditions may apply.",
+        "Self-loading/collection conditions apply; confirm before travel."
+      ],
+      "material_description": "Council-provided free mulch at the transfer station, subject to current resident eligibility and availability.",
+      "exclusions": [],
+      "evidence_basis": "PUBLIC_SOURCE",
+      "source_url": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+      "source_title": "Transfer Station",
+      "last_verified": "2026-09-06T08:55:00Z",
+      "verified_by": "OpenAI web review 2026-09-06",
+      "recheck_due": "2026-10-06T00:00:00Z",
+      "public_contact_url": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/"
+    }
+  }
+]

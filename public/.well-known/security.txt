@@ -1,0 +1,6 @@
+# Substriva vulnerability disclosure (RFC 9116). Added in the 11 Oct 2026 security pass.
+Contact: mailto:substriva@gmail.com
+Expires: 2027-10-10T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://substriva.com.au/.well-known/security.txt
+Policy: https://substriva.com.au/security

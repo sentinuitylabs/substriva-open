@@ -1,0 +1,30 @@
+{
+  "_read_me": "FIRST PILOT CONFIGURATION TEMPLATE. Copy to pilot.config.json (git-ignored), replace every <...>, then: npm run pilot:sql -- config/staging/pilot.config.json deploy/staging/out/pilot.sql . The generator refuses anything incomplete. Unknown imagery values: null + capture_date_basis NOT_STATED. Never put a credential VALUE in this file: only the secret NAME.",
+  "operator": "substriva:<your name>",
+  "access": { "team_domain": "https://<your-team>.cloudflareaccess.com" },
+  "organisation": {
+    "id": "org_<council_short_name>",
+    "name": "<Council legal name>",
+    "slug": "<council-short-name>",
+    "type": "COUNCIL",
+    "lga_name": "<LGA name>",
+    "official_domain": "<council.vic.gov.au>",
+    "official_website": "https://<www.council.vic.gov.au>",
+    "verification": {
+      "verified_by": "substriva:<your name>",
+      "verified_at": "<YYYY-MM-DDThh:mm:ssZ>",
+      "method": "<how you confirmed you are dealing with the council, e.g. call-back via switchboard number on council website>",
+      "official_contact_source": "<where that contact detail came from>"
+    }
+  },
+  "pilot": { "name": "<Reserve name> pilot", "bbox": [0, 0, 0, 0] },
+  "gis": {
+    "allowed_hosts": ["<gis.council.vic.gov.au>"],
+    "layer_urls": ["https://<gis.council.vic.gov.au>/arcgis/rest/services/<Folder>/<Service>/FeatureServer/<layer>"],
+    "credential_secret_name": null
+  },
+  "imagery": { "provider_selected": false, "note": "Replace with the provider block (see pilot.config.example.json) only after the licence is confirmed in writing." },
+  "members": [
+    { "email": "<first.land.manager@example-council.example>", "role": "ORG_ADMIN", "access_subject": null, "publisher": false }
+  ]
+}

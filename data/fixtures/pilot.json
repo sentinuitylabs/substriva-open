@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-09-06T00:00:00Z",
+  "pilot": {
+    "name": "Sample corridor (fixture)",
+    "description": "Synthetic demonstration data. No real place, council or document is described here.",
+    "bounds": [[-37.8720, 145.0400], [-37.8280, 145.1200]]
+  }
+}

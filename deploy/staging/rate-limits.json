@@ -1,0 +1,7 @@
+{
+  "_comment": "Single source of truth for the in-code (Workers rate-limit binding) thresholds. Read by SubstrivaStaging.psm1 (generated staging wrangler.toml) and by the browser acceptance harness, which runs the real UI under these exact limits. Period must be 10 or 60 seconds. Rationale: deploy/staging/WAF_RATE_LIMIT_SETUP.md.",
+  "RL_INSTITUTION_READ":   { "limit": 300, "period": 60, "key": "per signed-in person", "class": "A. authenticated workspace read APIs" },
+  "RL_INSTITUTION_WRITE":  { "limit": 30,  "period": 60, "key": "per signed-in person", "class": "B. mutating / admin APIs" },
+  "RL_IMAGERY_TILES":      { "limit": 800, "period": 10, "key": "per signed-in person", "class": "C. /api/institution/imagery/* tiles" },
+  "RL_COMMUNITY_EVIDENCE": { "limit": 5,   "period": 60, "key": "per client IP",        "class": "D. POST /api/community-evidence" }
+}

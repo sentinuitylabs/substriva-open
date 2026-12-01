@@ -1,0 +1,27 @@
+# Copyright (c) 2026 Zaak Cameron Nicholls (trading as SUBSTRIVA).
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+# If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+name = "substriva-plm25-sync"
+main = "sync-worker/index.js"
+compatibility_date = "2026-09-25"
+workers_dev = true
+preview_urls = false
+
+[vars]
+SYNC_REF = "substriva-plm25-sync/2026-09-26-fid-v2"
+SYNC_PAUSED = "false"
+
+[[d1_databases]]
+binding = "SOURCE_SYNC"
+database_name = "substriva-source-sync"
+database_id = "REDACTED_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "SNAPSHOTS"
+bucket_name = "REDACTED_R2_BUCKET_NAME"
+
+[triggers]
+crons = [
+  "17 2 * * *",
+  "7 * * * *"
+]

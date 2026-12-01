@@ -1,0 +1,31 @@
+node_modules
+dist
+.env
+.env.local
+.wrangler
+*.log
+__pycache__
+
+# Raw spatial downloads (large; provenance lives in data/spatial/fetch_records/)
+data/spatial/raw/
+.venv-tiles/
+
+# Local pilot acceptance harness output
+.acceptance/
+acceptance-output/
+
+# Staging tooling outputs (never commit)
+.build/
+.staging/
+deploy/staging/reports/
+deploy/staging/out/
+config/staging/pilot.config.json
+.dev.vars
+tests/.artifacts/
+
+# Production/local secrets
+.env.production
+.env.production.*
+.env.*
+!.env.example
+!.env.sample
